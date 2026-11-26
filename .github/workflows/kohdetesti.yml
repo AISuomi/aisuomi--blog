@@ -10,7 +10,7 @@ jobs:
     timeout-minutes: 5
 
     steps:
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.11"
 
@@ -19,55 +19,121 @@ jobs:
           pip install playwright
           playwright install --with-deps chromium
 
-      - name: Hae Nousukiidon kohteet
+      - name: Hae aktiiviset kohteet
         run: |
           python - <<'PY'
           from playwright.sync_api import sync_playwright
+          import json
+          import re
 
           with sync_playwright() as p:
               browser = p.chromium.launch(headless=True)
               page = browser.new_page(locale="fi-FI")
 
               page.goto(
-                  "https://huutomylly.fi/myyjat/nousukiito-oy",
+                  "https://huutomylly.fi/myyjat/54?iframe=1",
                   wait_until="domcontentloaded",
                   timeout=60000
               )
-
-              try:
-                  page.get_by_role(
-                      "button",
-                      name="Hyväksy asetukset"
-                  ).click(timeout=5000)
-              except Exception:
-                  pass
 
               page.wait_for_timeout(15000)
 
               links = page.locator(
                   'a[href*="/huutokaupat/"]'
               ).evaluate_all("""
-                  elements => elements.map(a => ({
-                      title: a.innerText.trim(),
-                      url: a.href
-                  }))
+                  elements => elements.map(a => {
+                      let card = a;
+
+                      for (let i = 0; i < 8; i++) {
+                          if (!card.parentElement) break;
+
+                          let parent = card.parentElement;
+
+                          let urls = new Set(
+                              Array.from(
+                                  parent.querySelectorAll(
+                                      'a[href*="/huutokaupat/"]'
+                                  )
+                              ).map(x => x.href)
+                          );
+
+                          if (urls.size > 1) break;
+
+                          card = parent;
+                      }
+
+                      return {
+                          title: a.innerText.trim(),
+                          url: a.href,
+                          text: card.innerText.trim()
+                      };
+                  })
               """)
 
-              seen = set()
+              items = {}
 
               for item in links:
-                  if item["url"] in seen:
+                  url = item["url"]
+                  match = re.search(r"-(\d+)(?:[/?#]|$)", url)
+
+                  if not match:
                       continue
 
-                  seen.add(item["url"])
-                  print(item["title"])
-                  print(item["url"])
-                  print("-" * 50)
+                  ident = match.group(1)
 
-              print("Löydettyjä kohdelinkkejä:", len(seen))
+                  if ident not in items:
+                      items[ident] = item
+                  elif len(item["title"]) > len(items[ident]["title"]):
+                      items[ident] = item
 
-              if not seen:
-                  print("Kohteita ei saatu luettua.")
+              active = []
+              ended = []
+              unknown = []
+
+              for ident, item in items.items():
+                  text = item["text"].lower()
+
+                  if re.search(
+                      r"\b(päättynyt|myyty|peruttu|suljettu)\b",
+                      text
+                  ):
+                      ended.append(item)
+                      continue
+
+                  if re.search(
+                      r"\b(päättyy|jäljellä)\b",
+                      text
+                  ):
+                      active.append(item)
+                  else:
+                      unknown.append(item)
+
+              print("\n=== AKTIIVISET KOHTEET ===")
+
+              for item in active:
+                  print(json.dumps(
+                      item,
+                      ensure_ascii=False
+                  ))
+
+              print("\n=== EPÄSELVÄT KOHTEET ===")
+
+              for item in unknown[:5]:
+                  print(json.dumps(
+                      item,
+                      ensure_ascii=False
+                  ))
+
+              print("\n=== YHTEENVETO ===")
+              print("Kaikki kohteet:", len(items))
+              print("Aktiiviset:", len(active))
+              print("Päättyneet:", len(ended))
+              print("Epäselvät:", len(unknown))
 
               browser.close()
+
+              if not active:
+                  raise SystemExit(
+                      "Aktiivisuutta ei voitu vahvistaa."
+                  )
           PY
