@@ -452,6 +452,22 @@ def investigate(item, listing):
     print("Vaihe 1: Tutkitaan kohdetta.")
 
     prompt = f"""
+
+TOIMITUKSELLINEN LINJA (ehdoton):
+Kirjoita kotiseutujournalismia, älä kiinteistöanalyysiä.
+Keskity varmasti tunnistetun alueen historiaan, luontoon,
+kulttuuriin ja kiinnostaviin dokumentoituihin tosiasioihin.
+Älä käsittele kaavoitusta, rakentamista, rajanylitystä,
+passintarkastuksia, käyttörajoituksia tai oikeudellisia
+kysymyksiä lainkaan. Älä tulkitse myyjän sanaleikkejä.
+Älä päättele kohteen etäisyyksiä, rajoja tai ominaisuuksia
+muista kiinteistöilmoituksista tai alueellisista lähteistä.
+Myyntikohteesta riittää lyhyt maininta myyjän ilmoittaman
+otsikon perusteella ja kehotus lukea alkuperäinen ilmoitus.
+Älä tulkitse yhteisosuuksia omistusmuodoksi tai vesialueeksi.
+Jos paikallista tietoa on vähän, käytä varmasti tunnistettua
+laajempaa aluetta. Älä keksi täytettä.
+
 Olet suomalainen tietokirjailijan taustatutkija.
 
 Tehtäväsi on selvittää tosiasioita.
@@ -538,6 +554,22 @@ def write_draft(item, research):
     print("Vaihe 2: Kirjoitetaan tarina.")
 
     prompt = f"""
+
+TOIMITUKSELLINEN LINJA (ehdoton):
+Kirjoita kotiseutujournalismia, älä kiinteistöanalyysiä.
+Keskity varmasti tunnistetun alueen historiaan, luontoon,
+kulttuuriin ja kiinnostaviin dokumentoituihin tosiasioihin.
+Älä käsittele kaavoitusta, rakentamista, rajanylitystä,
+passintarkastuksia, käyttörajoituksia tai oikeudellisia
+kysymyksiä lainkaan. Älä tulkitse myyjän sanaleikkejä.
+Älä päättele kohteen etäisyyksiä, rajoja tai ominaisuuksia
+muista kiinteistöilmoituksista tai alueellisista lähteistä.
+Myyntikohteesta riittää lyhyt maininta myyjän ilmoittaman
+otsikon perusteella ja kehotus lukea alkuperäinen ilmoitus.
+Älä tulkitse yhteisosuuksia omistusmuodoksi tai vesialueeksi.
+Jos paikallista tietoa on vähän, käytä varmasti tunnistettua
+laajempaa aluetta. Älä keksi täytettä.
+
 Olet AISuomi.blog-sivuston suomalainen
 tietokirjailija ja journalistinen matkakirjoittaja.
 
@@ -627,6 +659,24 @@ def check_facts(item, listing, draft):
     print("Vaihe 3: Tarkistetaan tosiasiat.")
 
     prompt = f"""
+
+TOIMITUKSELLINEN LINJA (ehdoton):
+Kirjoita kotiseutujournalismia, älä kiinteistöanalyysiä.
+Keskity varmasti tunnistetun alueen historiaan, luontoon,
+kulttuuriin ja kiinnostaviin dokumentoituihin tosiasioihin.
+Älä käsittele kaavoitusta, rakentamista, rajanylitystä,
+passintarkastuksia, käyttörajoituksia tai oikeudellisia
+kysymyksiä lainkaan. Älä tulkitse myyjän sanaleikkejä.
+Älä päättele kohteen etäisyyksiä, rajoja tai ominaisuuksia
+muista kiinteistöilmoituksista tai alueellisista lähteistä.
+Myyntikohteesta riittää lyhyt maininta myyjän ilmoittaman
+otsikon perusteella ja kehotus lukea alkuperäinen ilmoitus.
+Älä tulkitse yhteisosuuksia omistusmuodoksi tai vesialueeksi.
+Jos paikallista tietoa on vähän, käytä varmasti tunnistettua
+laajempaa aluetta. Älä keksi täytettä.
+
+Hylkää artikkeli, jos se rikkoo yllä olevaa toimituksellista linjaa, vaikka väite olisi sinänsä tosi.
+
 Olet erittäin kriittinen suomalainen faktantarkastaja.
 
 Et ole artikkelin kirjoittaja.
@@ -733,6 +783,22 @@ ja tarkistuksessa käytetyt lähdeviittaukset.
 def repair_draft(item, listing, research, draft, verdict):
     print("Vaihe 4: Korjataan artikkeli kerran.")
     prompt = f"""
+
+TOIMITUKSELLINEN LINJA (ehdoton):
+Kirjoita kotiseutujournalismia, älä kiinteistöanalyysiä.
+Keskity varmasti tunnistetun alueen historiaan, luontoon,
+kulttuuriin ja kiinnostaviin dokumentoituihin tosiasioihin.
+Älä käsittele kaavoitusta, rakentamista, rajanylitystä,
+passintarkastuksia, käyttörajoituksia tai oikeudellisia
+kysymyksiä lainkaan. Älä tulkitse myyjän sanaleikkejä.
+Älä päättele kohteen etäisyyksiä, rajoja tai ominaisuuksia
+muista kiinteistöilmoituksista tai alueellisista lähteistä.
+Myyntikohteesta riittää lyhyt maininta myyjän ilmoittaman
+otsikon perusteella ja kehotus lukea alkuperäinen ilmoitus.
+Älä tulkitse yhteisosuuksia omistusmuodoksi tai vesialueeksi.
+Jos paikallista tietoa on vähän, käytä varmasti tunnistettua
+laajempaa aluetta. Älä keksi täytettä.
+
 Korjaa suomenkielinen kohdetarina. Poista kaikki virheelliset,
 epävarmat ja tarkistajan kyseenalaistamat väitteet. Älä lisää uusia
 faktoja. Säilytä vain aineiston tukemat tiedot ja erota myyjän
@@ -813,7 +879,7 @@ def research_and_write(item):
         "deadline": item["deadline"],
         "status": "active",
         "fact_checked": True,
-        "editorial_version": 3
+        "editorial_version": 4
     }
 
 
@@ -1157,6 +1223,18 @@ def main():
 
     auctions = fetch_auctions()
 
+    old_ids = set(database)
+
+    # Poistetaan vanhan toimituslinjan jutut julkisesta näkymästä.
+    # Git-historia säilyttää aiemmat versiot.
+    for ident, item in list(database.items()):
+        if item.get("editorial_version", 0) < 4:
+            if not re.fullmatch(r"\d+", ident):
+                raise RuntimeError("Virheellinen kohdetunnus.")
+            (BLOG / f"{ident}.html").unlink(missing_ok=True)
+            del database[ident]
+            print("Vanha artikkeli poistettu:", ident)
+
     # Paivitetaan vanhojen tarinoiden tila.
 
     for ident, item in database.items():
@@ -1196,9 +1274,7 @@ def main():
     ]
 
     candidates.sort(
-        key=lambda item: datetime.fromisoformat(
-            item["deadline"]
-        )
+        key=lambda item: (item["id"] not in old_ids, datetime.fromisoformat(item["deadline"]))
     )
 
     print(
