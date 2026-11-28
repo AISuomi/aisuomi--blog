@@ -100,10 +100,10 @@ jobs:
                       ended.append(item)
                       continue
 
-                  if re.search(
-                      r"\b(päättyy|jäljellä)\b",
-                      text
-                  ):
+              if re.search(
+                  r"\b(päättyy|jäljellä)\b|\b\d{1,2}\.\d{1,2}\.\s+\d{1,2}:\d{2}\b",
+                  text
+              ):
                       active.append(item)
                   else:
                       unknown.append(item)
