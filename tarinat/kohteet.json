@@ -12,5 +12,33 @@
     "published": "2026-11-28T15:35:32.995919+02:00",
     "deadline": "2027-01-24T18:30:00+02:00",
     "status": "active"
+  },
+  "43352": {
+    "id": "43352",
+    "title": "Lapin sydämessä: Metsämaata Taatsintien varrella",
+    "auction_title": "Pokka Bohkká * Taatsintie & Kitinen n.400m rajalta *osuudet yhteisiin* n.5000m2 määräala metsämaata",
+    "url": "https://huutomylly.fi/huutokaupat/pokka-bohkka-taatsintie-kitinen-n400m-rajalta-osuudet-yhteisiin-n5000m2-maaraala-metsamaata-43352",
+    "body": "Pokka Bohkká, pieni kylä Kittilän kunnassa, sijaitsee Lapin rauhassa, missä erämaan hiljaisuus ja luonnon kauneus kohtaavat. Täällä Taatsintie kulkee Kitisen joen läheisyydessä, tarjoten pääsyn alueen moniin luontokohteisiin.\n\nTaatsintie on tie, joka vie syvälle Lapin sydämeen. Se kulkee Kitisen joen varrella, tarjoten pääsyn alueen moniin luontokohteisiin. Tieltä avautuvat näkymät Kitisen joelle, joka virtaa rauhallisesti metsän keskellä.\n\nTaatsin seita, noin kilometrin päässä Taatsintieltä, on yksi Lapin tunnetuimmista seidoista. Se on ollut saamelaisille pyhä paikka, jossa on harjoitettu uhrauksia ja rukoiltu hyvää saalista kalastuksessa ja metsästyksessä. Seita sijaitsee jyrkän kallionseinämän päällä Taatsijärven pohjoispuolella, ja sen ympäristö on täynnä historiaa ja kulttuuria. ([retkikohteet.fi](https://retkikohteet.fi/en/destinations/taatsin-seita/?utm_source=openai))\n\nTämä alue tarjoaa mahdollisuuden kokea Lapin luonnon rauhan ja kauneuden. Täällä voi nauttia kalastuksesta, metsästyksestä, vaeltamisesta ja muista ulkoilma-aktiviteeteista. Erämaan hiljaisuus ja luonnon kauneus tekevät tästä paikasta täydellisen paikan rentoutumiseen ja luonnon läheisyyteen.",
+    "sources": {
+      "https://retkikohteet.fi/en/destinations/taatsin-seita/?utm_source=openai": "Taatsin Seita - a sacred site in Kittilä, Lapland"
+    },
+    "published": "2026-11-28T16:05:06.901185+02:00",
+    "deadline": "2026-11-29T18:30:00+02:00",
+    "status": "active"
+  },
+  "43266": {
+    "id": "43266",
+    "title": "Nivunkijoki – Lapin salaisuudet valtionrajan varrella",
+    "auction_title": "Nivunkijoki osin omaksi * suomaista metsää valtionrajalta yhteisosuuksin * Puuttuuko passipaikka?",
+    "url": "https://huutomylly.fi/huutokaupat/nivunkijoki-osin-omaksi-suomaista-metsaa-valtionrajalta-yhteisosuuksin-puuttuuko-passipaikka-43266",
+    "body": "Nivunkijoki virtaa Lapin rauhassa, kulkien Muonion kunnassa ja muodostaen osan Suomen ja Ruotsin välistä valtionrajaa. Tämä joki on monelle tuntematon, mutta sen ympäristö kätkee sisäänsä kiehtovia tarinoita ja luonnon ihmeitä.\n\nNivunkijoki on osa Tornionjoen kansainvälistä vesienhoitoaluetta, joka ulottuu Suomen ja Ruotsin rajalle. ([tilastotkuvina.fi](https://tilastotkuvina.fi/vedet/jarvet/muonio/nivunkijarvi/?utm_source=openai))\n\nJokivarren alueella sijaitsee Nivunkijärvi, 1,4 neliökilometrin kokoinen järvi, jonka vesi on kirkasta ja ekologinen tila erinomainen. ([tilastotkuvina.fi](https://tilastotkuvina.fi/vedet/jarvet/muonio/nivunkijarvi/?utm_source=openai))\n\nNivunkijoki ja sen ympäristö ovat olleet asutettuja jo kivikaudella. Alueelta on löydetty muinaisia louhintakuoppia, tervahaudoja ja tulentekopaikkoja, jotka kertovat varhaisista asukkaista. ([nivunkivillage.com](https://nivunkivillage.com/explore-the-village/?utm_source=openai))\n\n1800-luvulla Nivunkijärven rannalle perustettiin perinteinen erämökki, joka myöhemmin kehittyi Nivunki-nimiseksi kyläksi. Tämä kylä on nykyisin tunnettu Nivunki Villagena, joka tarjoaa vierailleen mahdollisuuden kokea Lapin luonnon rauha ja kauneus. ([nivunkivillage.com](https://nivunkivillage.com/the-story-of-nivunki-village-from-wilderness-farm-to-glass-kota-village/?utm_source=openai))\n\nNivunkijoki ja sen ympäristö ovat monille tuntematon alue, mutta ne tarjoavat ainutlaatuisen mahdollisuuden tutustua Lapin saloihin ja historiaan.",
+    "sources": {
+      "https://tilastotkuvina.fi/vedet/jarvet/muonio/nivunkijarvi/?utm_source=openai": "Nivunkijärvi (1,4 km²) – järven tilastot ja sijainti | tilastotkuvina.fi",
+      "https://nivunkivillage.com/explore-the-village/?utm_source=openai": "Explore the village - Nivunki Village",
+      "https://nivunkivillage.com/the-story-of-nivunki-village-from-wilderness-farm-to-glass-kota-village/?utm_source=openai": "The Story of Nivunki Village: From Wilderness Farm to Glass Kota Village - Nivunki Village"
+    },
+    "published": "2026-11-28T16:05:10.205518+02:00",
+    "deadline": "2026-11-29T18:30:00+02:00",
+    "status": "active"
   }
 }
