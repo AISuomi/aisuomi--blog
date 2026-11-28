@@ -1,9 +1,7 @@
-
 import os
 import re
 import json
 import html
-import random
 
 from pathlib import Path
 from datetime import datetime
@@ -61,42 +59,80 @@ def fetch_auctions():
         browser = p.chromium.launch(headless=True)
         page = browser.new_page(locale="fi-FI")
 
-        page.goto(
-            SELLER,
-            wait_until="domcontentloaded",
-            timeout=60000
-        )
+        links = []
+        seen_pages = set()
+        seen_ids = set()
+        expected_total = None
 
-        page.wait_for_timeout(15000)
+        for number in range(1, 101):
+            response = page.goto(
+                f"{SELLER}&page={number}",
+                wait_until="domcontentloaded",
+                timeout=60000
+            )
+            if response is None or not response.ok:
+                raise RuntimeError(f"Sivun {number} lataus epaonnistui.")
 
-        links = page.locator(
-            'a[href*="/huutokaupat/"]'
-        ).evaluate_all("""
-            elements => elements.map(a => {
-                let card = a;
+            page.wait_for_timeout(15000)
+            text = page.locator("body").inner_text()
+            count = re.search(r"(\d+)\s*[-–]\s*(\d+)\s*/\s*(\d+)\s*kpl", text)
+            if not count:
+                raise RuntimeError("Kohdeluettelon sivumaaraa ei voitu vahvistaa.")
+            first, last, total = map(int, count.groups())
+            if expected_total is None:
+                expected_total = total
+            if total != expected_total or first != (number - 1) * 30 + 1 or last != min(number * 30, total):
+                raise RuntimeError("Kohdeluettelo muuttui tai sivunvaihto epaonnistui.")
 
-                for (let i = 0; i < 8; i++) {
-                    if (!card.parentElement) break;
+            batch = page.locator(
+                'a[href*="/huutokaupat/"]'
+            ).evaluate_all("""
+                elements => elements.map(a => {
+                    let card = a;
 
-                    let parent = card.parentElement;
+                    for (let i = 0; i < 8; i++) {
+                        if (!card.parentElement) break;
 
-                    let urls = new Set(
-                        Array.from(parent.querySelectorAll(
-                            'a[href*="/huutokaupat/"]'
-                        )).map(x => x.href)
-                    );
+                        let parent = card.parentElement;
 
-                    if (urls.size > 1) break;
-                    card = parent;
-                }
+                        let urls = new Set(
+                            Array.from(parent.querySelectorAll(
+                                'a[href*="/huutokaupat/"]'
+                            )).map(x => x.href)
+                        );
 
-                return {
-                    title: a.innerText.trim(),
-                    url: a.href,
-                    text: card.innerText.trim()
-                };
-            })
-        """)
+                        if (urls.size > 1) break;
+                        card = parent;
+                    }
+
+                    return {
+                        title: a.innerText.trim(),
+                        url: a.href,
+                        text: card.innerText.trim()
+                    };
+                })
+            """)
+
+            ids = set()
+            for item in batch:
+                parsed = urlparse(item["url"])
+                match = re.search(r"-(\d+)$", parsed.path)
+                if parsed.hostname == "huutomylly.fi" and match and item["title"].strip():
+                    ids.add(match.group(1))
+            signature = frozenset(ids)
+            if len(ids) != last - first + 1 or signature in seen_pages or ids & seen_ids:
+                raise RuntimeError(f"Sivun {number} kohteita ei voitu vahvistaa.")
+            seen_pages.add(signature)
+            seen_ids.update(ids)
+            links.extend(batch)
+            print(f"Sivu {number}: {len(ids)} kohdetta ({len(seen_ids)}/{total})")
+            if last == total:
+                break
+        else:
+            raise RuntimeError("Sivuraja saavutettiin ennen viimeista sivua.")
+
+        if len(seen_ids) != expected_total:
+            raise RuntimeError("Kaikkia kohteita ei saatu luettua.")
 
         browser.close()
 
@@ -148,7 +184,7 @@ def fetch_auctions():
         )
 
         if not match:
-            continue
+            raise RuntimeError(f"Kohteen {ident} paattymisaikaa ei voitu lukea.")
 
         day, month, hour, minute = map(
             int, match.groups()
@@ -175,7 +211,7 @@ def fetch_auctions():
                 )
 
         except ValueError:
-            continue
+            raise RuntimeError(f"Kohteen {ident} paattymisaika on virheellinen.")
 
         if end <= current:
             continue
@@ -665,9 +701,11 @@ def main():
         and ident != "43129"
     ]
 
-    random.shuffle(candidates)
+    candidates.sort(key=lambda item: datetime.fromisoformat(item["deadline"]))
 
     for item in candidates[:remaining]:
+        if datetime.fromisoformat(item["deadline"]) <= now():
+            continue
         try:
             article = research_and_write(item)
             database[item["id"]] = article
