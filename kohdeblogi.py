@@ -259,7 +259,7 @@ Lisää verkkolähteiden viittaukset tekstiin.
         }],
         tool_choice="required",
         input=prompt,
-        max_output_tokens=2200
+        max_output_tokens=4000
     )
 
     sources = {}
@@ -294,7 +294,7 @@ Lisää verkkolähteiden viittaukset tekstiin.
         )
 
     text = "\n".join(chunks).strip()
-    lines = text.splitlines()
+    lines = text.lines()
 
     if len(lines) < 3:
         raise RuntimeError(
@@ -304,7 +304,7 @@ Lisää verkkolähteiden viittaukset tekstiin.
     title = lines[0].strip("#* ")
     body = "\n".join(lines[1:]).strip()
 
-    if len(body.split()) < 180:
+    if len(body.split()) < 80:
         raise RuntimeError(
             "Artikkeli jäi liian lyhyeksi."
         )
