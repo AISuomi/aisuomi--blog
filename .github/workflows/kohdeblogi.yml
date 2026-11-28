@@ -1,0 +1,54 @@
+
+name: AISuomi - Maata ja tarinoita
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kohdeblogi
+  cancel-in-progress: false
+
+jobs:
+  write:
+
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+
+      - name: Avaa sivuston tiedostot
+        uses: actions/checkout@v4
+
+      - name: Asenna Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+
+      - name: Asenna tarvittavat ohjelmat
+        run: |
+          pip install openai playwright
+          playwright install --with-deps chromium
+
+      - name: Tekoaly kirjoittaa kohdetarinat
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY_SECRET }}
+          OPENAI_MODEL: gpt-4.1-mini
+        run: |
+          python kohdeblogi.py
+
+      - name: Julkaise tarinat
+        run: |
+          git config user.name "AISuomi AI"
+          git config user.email "ai@aisuomi.blog"
+
+          git add tarinat/
+
+          if git diff --cached --quiet; then
+            echo "Ei julkaistavia muutoksia."
+          else
+            git commit -m "AI: Paivita kohdetarinat"
+            git push
+          fi
