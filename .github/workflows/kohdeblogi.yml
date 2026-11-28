@@ -3,6 +3,8 @@ name: AISuomi - Maata ja tarinoita
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "17 * * * *"
 
 permissions:
   contents: write
