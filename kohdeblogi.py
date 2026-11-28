@@ -294,7 +294,7 @@ Lisää verkkolähteiden viittaukset tekstiin.
         )
 
     text = "\n".join(chunks).strip()
-    lines = text.lines()
+    lines = text.splitlines()
 
     if len(lines) < 3:
         raise RuntimeError(
