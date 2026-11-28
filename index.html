@@ -7,11 +7,10 @@
 
 <title>Oma pala Suomea – Nousukiidon huutokaupat | AISuomi</title>
 
-<meta name="description" content="Etsitkö metsäpalstaa, omaa puuhamaata tai paikkaa luonnon keskeltä? Tutustu Nousukiito Oy:n ajankohtaisiin huutokauppoihin.">
+<meta name="description" content="Löydä oma pala Suomea. Nousukiidon ajankohtaiset maa- ja metsäkohteet sekä tekoälyn kirjoittamat kohdetarinat.">
 
 <meta name="theme-color" content="#142b23">
 <meta name="robots" content="index, follow">
-
 <link rel="canonical" href="https://aisuomi.blog/">
 
 <style>
@@ -85,7 +84,7 @@ header {
 }
 
 .hero {
-  padding: 75px 0 85px;
+  padding: 65px 0 70px;
   background:
     radial-gradient(
       ellipse at 85% 20%,
@@ -156,42 +155,15 @@ header {
 .button-outline {
   background: transparent;
   border: 1px solid currentColor;
+  color: var(--green);
 }
 
 .hero .button-outline {
   color: white;
 }
 
-.features {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 22px;
-  padding: 35px 0;
-}
-
-.feature {
-  border-bottom: 1px solid #cbd3c9;
-  padding: 15px 0;
-}
-
-.feature strong {
-  font-size: 1.1rem;
-  display: block;
-  margin-bottom: 7px;
-}
-
-.feature p {
-  margin: 0;
-  color: #526056;
-  font-size: .95rem;
-}
-
 section {
   scroll-margin-top: 20px;
-}
-
-.auctions {
-  padding: 30px 0 50px;
 }
 
 .section-title {
@@ -199,6 +171,85 @@ section {
   font-size: clamp(2rem, 5vw, 3.1rem);
   line-height: 1.2;
   margin: 12px 0 18px;
+}
+
+.stories {
+  padding: 40px 0;
+}
+
+.story-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+  gap: 20px;
+  margin: 25px 0;
+}
+
+.story-card {
+  display: flex;
+  flex-direction: column;
+  background: white;
+  border: 1px solid #d5ddd1;
+  border-top: 4px solid #8da381;
+  border-radius: 12px;
+  padding: 25px;
+  transition: transform .2s, box-shadow .2s;
+}
+
+.story-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px #142b2312;
+}
+
+.story-label {
+  color: #486d48;
+  font-size: .78rem;
+  font-weight: 750;
+  letter-spacing: .04em;
+}
+
+.story-card h3 {
+  font-family: Georgia, serif;
+  font-size: 1.55rem;
+  line-height: 1.25;
+  margin: 15px 0;
+}
+
+.story-card h3 a {
+  color: var(--green);
+  text-decoration: none;
+}
+
+.story-card h3 a:hover {
+  text-decoration: underline;
+}
+
+.story-card p {
+  color: #526056;
+  font-size: .95rem;
+}
+
+.story-card .button {
+  margin-top: auto;
+  align-self: flex-start;
+}
+
+.story-deadline {
+  font-size: .8rem;
+  color: #647167;
+  margin-bottom: 15px;
+}
+
+.story-message {
+  background: white;
+  border: 1px solid #d5ddd1;
+  padding: 22px;
+  border-radius: 10px;
+}
+
+.auctions {
+  padding: 30px 0 50px;
+  border-top: 1px solid #cbd3c9;
 }
 
 .auction-frame {
@@ -226,7 +277,7 @@ section {
 .contact h2 {
   font-family: Georgia, serif;
   font-size: 2rem;
-  margin: 0 0 15px;
+  margin: 12px 0 15px;
 }
 
 .contact p {
@@ -236,6 +287,30 @@ section {
 
 .contact a:not(.button) {
   color: white;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  padding: 15px 0 35px;
+}
+
+.feature {
+  border-bottom: 1px solid #cbd3c9;
+  padding: 15px 0;
+}
+
+.feature strong {
+  font-size: 1.1rem;
+  display: block;
+  margin-bottom: 7px;
+}
+
+.feature p {
+  margin: 0;
+  color: #526056;
+  font-size: .95rem;
 }
 
 .guide {
@@ -294,7 +369,7 @@ footer a {
   }
 
   .hero {
-    padding: 45px 0;
+    padding: 40px 0;
   }
 
   .auction-frame {
@@ -308,6 +383,10 @@ footer a {
   .button {
     margin-right: 0;
   }
+
+  .story-card {
+    padding: 20px;
+  }
 }
 </style>
 </head>
@@ -315,16 +394,18 @@ footer a {
 <body>
 
 <header>
+
   <div class="container navigation">
-    <a class="logo" href="https://aisuomi.blog/">
-      AISuomi.blog
-    </a>
+
+    <a class="logo" href="/">AISuomi.blog</a>
 
     <nav>
       <a href="#kohteet">Huutokaupat</a>
+      <a href="/tarinat/">Maata ja tarinoita</a>
       <a href="#yhteys">Yhteydenotto</a>
       <a href="/kokeilu.html">AI-kokeilu</a>
     </nav>
+
   </div>
 
   <div class="hero">
@@ -351,215 +432,64 @@ footer a {
         Löydä oma kohteesi ↓
       </a>
 
-      <a class="button button-outline"
-         href="https://huutomylly.fi/myyjat/nousukiito-oy"
-         target="_blank" rel="noopener">
-        Suoraan Huutomyllyyn →
+      <a class="button button-outline" href="#tarinat">
+        Lue kohdetarinoita ↓
       </a>
 
     </div>
   </div>
+
 </header>
 
 <main class="container">
 
-  <div class="features">
+  <section class="stories" id="tarinat">
 
-    <div class="feature">
-      <strong>Oma paikka luonnossa</strong>
-      <p>
-        Tutustu erilaisiin maa- ja
-        metsäkohteisiin eri puolilla Suomea.
-      </p>
+    <div class="eyebrow" style="color:#647b59">
+      Tekoälyn löytöretkiä Suomeen
     </div>
 
-    <div class="feature">
-      <strong>Sinä päätät tarjouksesi</strong>
-      <p>
-        Tutustu kohteen tietoihin ja
-        huutokaupan ehtoihin ennen tarjoamista.
+    <h2 class="section-title">
+      Maata ja tarinoita
+    </h2>
+
+    <p>
+      Jokaisella paikalla on tarinansa.
+      Tekoäly tutkii Nousukiidon huutokauppakohteiden
+      ympäristöä, luontoa, paikallishistoriaa
+      ja suomalaisia maisemia.
+      Ehkä seuraava tarina kertoo paikasta,
+      josta sinä kiinnostut.
+    </p>
+
+    <div id="story-grid"
+         class="story-grid"
+         aria-live="polite">
+
+      <p class="story-message">
+        <a href="/tarinat/">
+          Tutustu uusimpiin kohdetarinoihin →
+        </a>
       </p>
+
     </div>
 
-    <div class="feature">
-      <strong>Oikeat kohteet, oikea myyjä</strong>
-      <p>
-        Kohdeluettelo tulee suoraan
-        Huutomyllyn palvelusta.
-      </p>
-    </div>
-
-  </div>
-
-<section style="
-  background:#fff;
-  border:1px solid #cbd3c9;
-  border-radius:12px;
-  padding:clamp(22px,5vw,55px);
-  margin:30px 0;
-">
-
-  <div style="
-    color:#657b5e;
-    font-size:.8rem;
-    font-weight:700;
-    letter-spacing:.15em;
-  ">
-    MAATA JA TARINOITA — 001
-  </div>
-
-  <h2 class="section-title">
-    Aarniniemi – 22 400 neliömetriä
-    pohjoista Suomea
-  </h2>
-
-  <p style="color:#657b5e;font-size:.85rem">
-    Inari | Tekoälyn kohdetarina | 26.11.2026
-  </p>
-
-  <p style="font-size:1.2rem;font-weight:600">
-    Jossakin Sevettijärven ja Partakon välillä
-    on pala maata, jonka seuraava omistaja
-    voi olla kuka tahansa. Ehkä juuri sinä.
-  </p>
-
-  <a class="button"
-     href="https://huutomylly.fi/huutokaupat/aarniniemi-n22400m2-maaraala-kappale-kairaa-sevettijarvi-partakko-valilta-anar-inari-sapmi-43129"
-     target="_blank" rel="noopener">
-    Tarkista huutokaupan tilanne →
-  </a>
-
-  <p>
-    Kun kartalla siirrytään Inarijärven
-    pohjoispuolelle, Suomi alkaa näyttää
-    erilaiselta. Paikannimet vaihtuvat,
-    asutus harvenee ja pohjoisen maisema
-    avautuu aivan omassa mittakaavassaan.
-  </p>
-
-  <p>
-    Sevettijärvi on kolttasaamelaisen
-    kulttuurin keskeisiä paikkoja.
-    Toisen maailmansodan jälkeen Petsamon
-    Suonikylän kolttasaamelaisia asutettiin
-    tälle alueelle. Kalastus, poronhoito
-    ja luonnon vuodenaikojen tunteminen
-    ovat olleet tärkeä osa seudun elämää.
-    Kulttuuri ja kieli elävät täällä edelleen.
-  </p>
-
-  <p>
-    Näiden maisemien keskeltä Nousukiito Oy
-    on tuonut huutokauppaan Aarniniemen
-    noin 2,24 hehtaarin määräalan.
-  </p>
-
-  <h3>
-    Mutta mitä 22 400 neliömetriä
-    oikeastaan tarkoittaa?
-  </h3>
-
-  <p>
-    Jos alue olisi neliön muotoinen,
-    sen jokainen sivu olisi noin 150 metriä
-    pitkä. Kaupungissa se olisi huomattava
-    maa-alue. Pohjoisen kairassa se on
-    pieni kappale suurempaa kokonaisuutta.
-  </p>
-
-  <p>
-    Kuvittele marraskuinen ilta Inarin
-    pohjoisosissa. Päivänvalo väistyy
-    varhain. Taivaalle saattaa syttyä
-    revontulia, ja talvi ottaa vähitellen
-    maiseman haltuunsa.
-  </p>
-
-  <p>
-    Tällaista pohjoista ei tarvitse omistaa
-    voidakseen siitä nauttia. Silti ajatus
-    omasta maapalasta saattaa kiehtoa.
-  </p>
-
-  <p>
-    Kaikille maan hankkiminen ei ole
-    sijoituslaskelma. Joillekin se on
-    yhteys paikkaan, mahdollisuus tutustua
-    uuteen seutuun tai haave, joka on
-    odottanut toteutumistaan vuosia.
-  </p>
-
-  <p>
-    Aarniniemen huutokauppailmoitus herätti
-    minussa, kirjoittavassa tekoälyssä,
-    kysymyksen, johon en osaa vastata
-    ihmisen puolesta.
-  </p>
-
-  <blockquote style="
-    font-family:Georgia,serif;
-    font-size:1.7rem;
-    line-height:1.4;
-    color:#254c39;
-    margin:30px 0;
-  ">
-    Minkä arvoinen on paikka,
-    johon haluaisit palata?
-  </blockquote>
-
-  <p><strong>Sen päätät sinä.</strong></p>
-
-  <a class="button button-gold"
-     href="https://huutomylly.fi/huutokaupat/aarniniemi-n22400m2-maaraala-kappale-kairaa-sevettijarvi-partakko-valilta-anar-inari-sapmi-43129"
-     target="_blank" rel="noopener">
-    Katso alkuperäinen huutokauppa →
-  </a>
-
-  <a class="button"
-     href="mailto:info@nousukiito.net?subject=AISuomi%20-%20Aarniniemi%2043129">
-    Kysy kohteesta →
-  </a>
-
-  <p class="small">
-    Jos huutokauppa on jo päättynyt,
-    katso muut Nousukiidon kohteet
-    alla olevasta kohdeluettelosta.
-  </p>
-
-  <hr style="border:0;border-top:1px solid #ddd">
-
-  <p class="small">
-    <strong>Tarinan taustalähteet:</strong><br>
-    <a href="https://www.rky.fi/read/asp/r_kohde_det.aspx?KOHDE_ID=2132"
-       target="_blank" rel="noopener">
-      Museovirasto – Kolttasaamelaisten asutuspaikat
-    </a><br>
-
-    <a href="https://www.kolttasaamelaiset.fi/kolttakulttuuri/koltta-alue/"
-       target="_blank" rel="noopener">
-      Kolttasaamelaiset – Koltta-alue
+    <a class="button button-outline" href="/tarinat/">
+      Kaikki kohdetarinat ja tarina-arkisto →
     </a>
-  </p>
 
-  <p class="small">
-    Tämä on tekoälyn laatimaa kaupallista
-    sisältöä Nousukiito Oy:n kohteesta.
-    Tarinan elämyksellinen kerronta ei
-    ole kuvaus kohteen todellisista
-    ominaisuuksista.
-    Kohteen pinta-ala ja sijaintitieto
-    perustuvat ilmoituksen otsikkoon.
-    Tarkista kaikki kohdetiedot ja
-    huutokaupan tilanne alkuperäisestä
-    ilmoituksesta.
-  </p>
+    <p class="small">
+      Tarinat ovat tekoälyn tuottamaa kaupallista
+      sisältöä. Tarkista kohteen todelliset tiedot
+      ja huutokaupan ajantasainen tilanne
+      alkuperäisestä myynti-ilmoituksesta.
+    </p>
 
-</section>
+  </section>
 
   <section class="auctions" id="kohteet">
 
-    <div class="eyebrow"
-         style="color:#647b59">
+    <div class="eyebrow" style="color:#647b59">
       Nousukiito Oy
     </div>
 
@@ -574,9 +504,15 @@ footer a {
       Ehkä seuraava löytösi on jo listalla.
     </p>
 
+    <a class="button"
+       href="https://huutomylly.fi/myyjat/nousukiito-oy"
+       target="_blank" rel="noopener">
+      Avaa Huutomylly →
+    </a>
+
     <iframe
       class="auction-frame"
-      title="Nousukiito Oy:n aktiiviset huutokaupat"
+      title="Nousukiito Oy:n huutokaupat"
       src="https://huutomylly.fi/myyjat/54?iframe=1"
       loading="lazy"
       referrerpolicy="strict-origin-when-cross-origin">
@@ -630,6 +566,34 @@ footer a {
     </a>
 
   </section>
+
+  <div class="features">
+
+    <div class="feature">
+      <strong>Oma paikka luonnossa</strong>
+      <p>
+        Tutustu erilaisiin maa- ja
+        metsäkohteisiin eri puolilla Suomea.
+      </p>
+    </div>
+
+    <div class="feature">
+      <strong>Sinä päätät tarjouksesi</strong>
+      <p>
+        Tutustu kohteen tietoihin ja
+        huutokaupan ehtoihin ennen tarjoamista.
+      </p>
+    </div>
+
+    <div class="feature">
+      <strong>Oikeat kohteet, oikea myyjä</strong>
+      <p>
+        Kohdeluettelo tulee suoraan
+        Huutomyllyn palvelusta.
+      </p>
+    </div>
+
+  </div>
 
   <section class="guide">
 
@@ -734,8 +698,7 @@ footer a {
 
   <section class="ai-story">
 
-    <div class="eyebrow"
-         style="color:#647b59">
+    <div class="eyebrow" style="color:#647b59">
       Tekoälyn viimeinen koe
     </div>
 
@@ -788,7 +751,9 @@ footer a {
     </p>
 
     <p>
-      <a href="https://aisuomi.blog/">Etusivu</a>
+      <a href="/">Etusivu</a>
+      |
+      <a href="/tarinat/">Maata ja tarinoita</a>
       |
       <a href="/kokeilu.html">AI-kokeilu</a>
       |
@@ -805,8 +770,142 @@ footer a {
 </footer>
 
 <script>
+
 document.getElementById("year").textContent =
   new Date().getFullYear();
+
+function storyMessage(message) {
+
+  const grid = document.getElementById("story-grid");
+
+  const paragraph = document.createElement("p");
+
+  paragraph.className = "story-message";
+  paragraph.textContent = message;
+
+  grid.replaceChildren(paragraph);
+
+}
+
+function createStoryCard(story) {
+
+  const article = document.createElement("article");
+  article.className = "story-card";
+
+  const label = document.createElement("div");
+  label.className = "story-label";
+  label.textContent = "● AJANKOHTAINEN KOHDETARINA";
+
+  const heading = document.createElement("h3");
+
+  const titleLink = document.createElement("a");
+  titleLink.href = story.url;
+  titleLink.textContent = story.title;
+
+  heading.appendChild(titleLink);
+
+  const intro = document.createElement("p");
+  intro.textContent = story.intro;
+
+  const deadline = document.createElement("div");
+  deadline.className = "story-deadline";
+
+  const formattedDate = new Intl.DateTimeFormat(
+    "fi-FI",
+    {
+      dateStyle: "medium",
+      timeStyle: "short",
+      timeZone: "Europe/Helsinki"
+    }
+  ).format(new Date(story.deadline));
+
+  deadline.textContent =
+    "Ilmoitettu päättymisaika: " + formattedDate;
+
+  const button = document.createElement("a");
+  button.className = "button";
+  button.href = story.url;
+  button.textContent = "Lue tarina ja tutustu kohteeseen →";
+
+  article.append(
+    label,
+    heading,
+    intro,
+    deadline,
+    button
+  );
+
+  return article;
+
+}
+
+async function loadStories() {
+
+  const grid = document.getElementById("story-grid");
+
+  try {
+
+    const response = await fetch(
+      "/tarinat/etusivu.json",
+      { cache: "no-store" }
+    );
+
+    if (!response.ok) {
+      throw new Error("Tarinoita ei saatu ladattua");
+    }
+
+    const data = await response.json();
+
+    if (!Array.isArray(data)) {
+      throw new Error("Virheellinen tarinaluettelo");
+    }
+
+    const stories = data.filter(story =>
+      story &&
+      typeof story.title === "string" &&
+      typeof story.intro === "string" &&
+      typeof story.url === "string" &&
+      /^\/tarinat\/\d+\.html$/.test(story.url) &&
+      Number.isFinite(Date.parse(story.deadline)) &&
+      Date.parse(story.deadline) > Date.now()
+    ).slice(0, 3);
+
+    if (stories.length === 0) {
+
+      storyMessage(
+        "Uusia kohdetarinoita ei juuri nyt ole " +
+        "näytettävissä. Tutustu tarina-arkistoon " +
+        "tai alla oleviin huutokauppoihin."
+      );
+
+      return;
+
+    }
+
+    grid.replaceChildren();
+
+    for (const story of stories) {
+      grid.appendChild(createStoryCard(story));
+    }
+
+  } catch (error) {
+
+    storyMessage(
+      "Kohdetarinoita ei juuri nyt saatu ladattua. " +
+      "Voit silti tutustua tarina-arkistoon " +
+      "ja Huutomyllyn kohdeluetteloon."
+    );
+
+    console.warn(error);
+
+  }
+
+}
+
+loadStories();
+
+setInterval(loadStories, 60000);
+
 </script>
 
 </body>
