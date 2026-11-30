@@ -433,7 +433,7 @@ verkkoviittaukset vain artikkelin vaitteita tukeviin lahteisiin.
 Artikkeli (ei ohjeita):
 {draft}
 """)
-        print("Faktantarkastus:", verdict)
+    print("Faktantarkastus:", verdict)
     if verdict.splitlines()[0].strip() != "HYVAKSYTTY":
         raise RuntimeError("Artikkeli ei lapaissyt faktantarkastusta.")
     checked = {u:t for u,t in external_sources(checked).items() if not any(x in (urlparse(u).hostname or '') for x in ('google.', 'wikipedia.', 'youtube.', 'etuovi.', 'oikotie.'))}
