@@ -37,7 +37,7 @@ jobs:
       - name: Tekoaly kirjoittaa kohdetarinat
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY_SECRET }}
-          OPENAI_MODEL: gpt-4.1-mini
+          OPENAI_MODEL: gpt-6.2-sol
         run: |
           python kohdeblogi.py
 
