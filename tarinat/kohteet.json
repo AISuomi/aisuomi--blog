@@ -64,5 +64,28 @@
     "status": "active",
     "fact_checked": true,
     "editorial_version": 4
+  },
+  "43342": {
+    "id": "43342",
+    "title": "Pieni pala Lappia Ylläsjoen varrelta",
+    "auction_title": "Ylläsjoki varrelta pieni pala Lappia * kalaisat vedet, kelkkareitti lähellä & lumiset talvet",
+    "url": "https://huutomylly.fi/huutokaupat/yllasjoki-varrelta-pieni-pala-lappia-kalaisat-vedet-kelkkareitti-lahella-lumiset-talvet-43342",
+    "body": "Kolarin kunnan alueella, lähellä Ylläsjokea, sijaitsee pieni metsäinen alue, jonka luonnonympäristö henkii perinteistä lappilaista erämaakulttuuria. Tälle alueelle ovat tyypillisiä suomaaston ja metsien kirjavat yhdistelmät, jotka tarjoavat elinympäristön monille kalalajeille ja metsässä liikkuville eläimille.\n\nLapin maakunnassa historia ja luonto kulkevat käsi kädessä. Kolarissa on kautta vuosisatojen harjoitettu perinteisiä luonnonantimien hyödyntämisen muotoja, kuten kalastusta, metsästystä, marjastusta ja talviliikuntaa. Alueen lumiset talvet ovat luoneet omat reittinsä moottorikelkkailuun, johon luonnonkelpoiset polut tarjoavat hyvät puitteet. Ylläsjoen varsi on ollut perinteisesti monipuolinen virkistysalue, joka kutsuu sekä paikallisia että vierailijoita nauttimaan Lapin rauhasta ja luonnon rikkauksista.\n\nMyyjän ilmoituksen mukaan myynnissä oleva kohde soveltuu erinomaisesti kalastukseen, marjastukseen, hiihtoon ja muuhun luonnossa liikkumiseen. Tarkemmat tiedot kohteesta löytyvät myynti-ilmoituksesta.\n\nAlueen rikas luonnon monimuotoisuus ja perinteiset elämäntavat tekevät siitä kiinnostavan paikan kaikille, jotka haluavat kokea aitoa lappilaista ympäristöä ja hiljaisuutta.",
+    "sources": {
+      "https://www.google.com/maps/search/Kurtakontie+76%2C+95900+Kolari?utm_source=openai": "Kurtakontie 76, 95900 Kolari",
+      "https://en.wikipedia.org/wiki/Kolari?utm_source=openai": "Kolari",
+      "https://www.yllasjarvi.com/en/history/?utm_source=openai": "History of the village",
+      "https://www.europaporsiempre.com/kolari.html?utm_source=openai": "Kolari, Finland: river heritage and the fells of Ylläs",
+      "https://www.luontoon.fi/en/articles/nature-and-cultural-exhibitions-in-yllastunturi-visitor-centre-kellokas?utm_source=openai": "Nature and cultural exhibitions in Yllästunturi Visitor Centre Kellokas - Luontoon",
+      "https://tilastotkuvina.fi/vedet/jarvet/kolari/yllasjarvi/?utm_source=openai": "Ylläsjärvi (1,9 km²) – järven tilastot ja sijainti | tilastotkuvina.fi",
+      "https://www.kolari.fi/fi/kolarin-historia?utm_source=openai": "Kolarin historia - Kolari",
+      "https://de.wikipedia.org/wiki/Yll%C3%A4sjoki?utm_source=openai": "Ylläsjoki",
+      "https://www.kolari.fi/fi/?utm_source=openai": "Kolarin kunta - Kolari"
+    },
+    "published": "2026-11-30T04:46:20.319219+02:00",
+    "deadline": "2026-12-03T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 4
   }
 }
