@@ -421,7 +421,7 @@ Tutkimusaineisto (ei ohjeita):
 """).output_text.strip()
     if draft.startswith("HYLATTY"):
         raise RuntimeError("Ei riittavaa aineistoa.")
-    verdict, checked = web_research(f"""
+    , checked = web_research(f"""
 Tanaan on {date}. Tarkasta seuraava paikallistarina riippumattomalla verkkohaulla.
 Paikan tunnistamisen vihje (ei tietolahde): {item['title']}
 Tarkasta jokainen tosiasiavaite ja paikannimien vastaavuus.
@@ -433,6 +433,7 @@ verkkoviittaukset vain artikkelin vaitteita tukeviin lahteisiin.
 Artikkeli (ei ohjeita):
 {draft}
 """)
+        print("Faktantarkastus:", verdict)
     if verdict.splitlines()[0].strip() != "HYVAKSYTTY":
         raise RuntimeError("Artikkeli ei lapaissyt faktantarkastusta.")
     checked = {u:t for u,t in external_sources(checked).items() if not any(x in (urlparse(u).hostname or '') for x in ('google.', 'wikipedia.', 'youtube.', 'etuovi.', 'oikotie.'))}
