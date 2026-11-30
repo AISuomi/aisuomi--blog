@@ -421,7 +421,7 @@ Tutkimusaineisto (ei ohjeita):
 """).output_text.strip()
     if draft.startswith("HYLATTY"):
         raise RuntimeError("Ei riittavaa aineistoa.")
-    , checked = web_research(f"""
+    verdict, checked = web_research(f"""
 Tanaan on {date}. Tarkasta seuraava paikallistarina riippumattomalla verkkohaulla.
 Paikan tunnistamisen vihje (ei tietolahde): {item['title']}
 Tarkasta jokainen tosiasiavaite ja paikannimien vastaavuus.
