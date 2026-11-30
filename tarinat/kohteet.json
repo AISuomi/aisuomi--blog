@@ -1,1 +1,33 @@
-{}
+{
+  "43475": {
+    "id": "43475",
+    "title": "Rautuskylän pihat avautuvat järvelle",
+    "auction_title": "Rautuskylä * Mantovaara * pieni määräala Lapin maata * osuudet yhteisiin",
+    "url": "https://huutomylly.fi/huutokaupat/rautuskyla-mantovaara-pieni-maaraala-lapin-maata-osuudet-yhteisiin-43475",
+    "body": "Kittilän Rautuskylässä talot ja pellot myötäilevät Rautusjärven etelä- ja länsirantaa. Perinteiset talonpoikaispihat sijoittuvat väljästi kumpuilevaan maastoon ja avautuvat järvelle päin. Rantakylän historiasta kertovat pihojen lisäksi pellot: osa niistä raivattiin suomaalle. Kylän vanhat rakennukset ovat pääosin 1800-luvun lopulta ja 1900-luvun alkupuolelta. Kittilän kunnan kaavaselostuksessa sama rantakylä esiintyy myös nimellä Rauduskylä. Sen maisemaa jäsentävät järven suuntaan avautuvat pihat ja rantaa seuraavat pellot.",
+    "sources": {
+      "https://kittila.fi/sites/default/files/2021-09/Kaavaselostus%2C%20sivut%2071-79.pdf": "Microsoft Word - Levi OYK Selostus 25.02.2008.doc"
+    },
+    "published": "2026-11-30T16:04:29.865148+02:00",
+    "deadline": "2026-12-01T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
+  },
+  "43439": {
+    "id": "43439",
+    "title": "Konttajärvi säästyi sodan tuhoilta",
+    "auction_title": "Määräala Lapista * osuudet yhteisiin * metsämaa, touhutontti, tukikohta * Konttajärvi",
+    "url": "https://huutomylly.fi/huutokaupat/maaraala-lapista-osuudet-yhteisiin-metsamaa-touhutontti-tukikohta-konttajarvi-43439",
+    "body": "Pellon Konttajärvellä pihapiirit muodostavat viljelysten keskellä nauhan, joka seuraa järven rantaa. Kylän vanhimmat rakennukset ovat peräisin 1800-luvun lopulta ja 1900-luvun alkupuolelta. Lapin liiton Länsi-Lapin maakuntakaavaselostus kertoo Konttajärven säästyneen sodan tuhoilta. Kylän historiaa voi lukea sekä yksittäisistä rakennuksista että pihapiirien sijoittumisesta: rakennusten ikä kertoo rakentamisen eri vaiheista, kun taas rantaa seuraava nauha näyttää, miten perinteiset pihapiirit asettuvat järven ja viljelysten maisemaan.",
+    "sources": {
+      "https://www.pello.fi/kunta-ja-hallinto/elinvoimaiset-kylat/konttajarvi.html": "Konttajärvi - Pellon kunta",
+      "https://www.lapinliitto.fi/wp-content/uploads/2020/11/Lansi-Lapin-maakuntakaavaselostus-lainvoima.pdf?utm_source=openai": "Länsi-Lapin maakuntakaava — ALUEKUVAUKSET — LIITE 1."
+    },
+    "published": "2026-11-30T16:06:22.100780+02:00",
+    "deadline": "2026-12-02T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
+  }
+}
