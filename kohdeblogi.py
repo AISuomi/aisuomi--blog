@@ -221,7 +221,7 @@ def fetch_auctions():
         text = item["text"].lower()
 
         if re.search(
-            r"\b(päättynyt|myyty|peruttu|suljettu)\b",
+            r"(?m)^[ 	]*päättynyt[ 	]*$",
             text
         ):
             continue
@@ -233,9 +233,11 @@ def fetch_auctions():
         )
 
         if not match:
-            raise RuntimeError(
-                f"Kohteen {ident} paattymisaikaa ei voitu lukea."
+            print(
+                f"Kohde {ident} ohitetaan: "
+                "paattymisaikaa ei voitu vahvistaa."
             )
+            continue
 
         day, month, hour, minute = map(
             int, match.groups()
