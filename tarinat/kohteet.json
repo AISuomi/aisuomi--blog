@@ -10,7 +10,7 @@
     },
     "published": "2026-11-30T16:04:29.865148+02:00",
     "deadline": "2026-12-01T18:30:00+02:00",
-    "status": "active",
+    "status": "ended",
     "fact_checked": true,
     "editorial_version": 5
   },
@@ -26,6 +26,40 @@
     },
     "published": "2026-11-30T16:06:22.100780+02:00",
     "deadline": "2026-12-02T18:30:00+02:00",
+    "status": "ended",
+    "fact_checked": true,
+    "editorial_version": 5
+  },
+  "42530": {
+    "id": "42530",
+    "title": "Kiehvuopion pohjoisrannalta löytyi jälkiä kiven työstämisestä",
+    "auction_title": "Könkämäeno rantaa * Kiehvuopio * Muonionjoki alku * yhteisosuudet Lätäseno Kelottijärvi Vakkojoki ym",
+    "url": "https://huutomylly.fi/huutokaupat/konkamaeno-rantaa-kiehvuopio-muonionjoki-alku-yhteisosuudet-lataseno-kelottijarvi-vakkojoki-ym-42530",
+    "body": "Enontekiöllä Könkämäeno levenee Kiehvuopioksi Kelottijärven pohjoispuolella. Laajentuman pohjoisrannalla sijaitsee kivikautinen asuinpaikka, jonka tarkempaa ajoitusta ei tunneta. Paikalta kerättyjä löytöjä kirjattiin Kansallismuseon kokoelmiin 22. lokakuuta 1973.\n\nKun Markku Torvinen tarkasti asuinpaikan vuonna 1985, hän löysi kvartsi- ja kvartsiitti-iskoksia. Iskokset ovat kappaleita, jotka irtoavat kiveä työstettäessä. Kiehvuopion löydöt kertovat siis yhdestä rannalla tehdystä työstä: siellä työstettiin kiveä. Se, mihin kivikauden vaiheeseen työ ajoittuu, jää avoimeksi.",
+    "sources": {
+      "https://www.kyppi.fi/palveluikkuna/mjreki/read/asp/r_kohde_det.aspx?KOHDE_ID=47010090": "Kulttuuriympäristön palveluikkuna",
+      "https://www.kyppi.fi/palveluikkuna/kmloyto/read/asp/r_loyto_det.aspx?LOYTO_ID=9162": "Kulttuuriympäristön palveluikkuna",
+      "https://tieteentermipankki.fi/wiki/Arkeologia%3Aiskos?utm_source=openai": "Arkeologia:iskos – Tieteen termipankki"
+    },
+    "published": "2026-12-03T13:04:29.621987+02:00",
+    "deadline": "2026-12-06T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
+  },
+  "43397": {
+    "id": "43397",
+    "title": "Väkevä-Tuomas ja Taalonorkuman jättiläiset",
+    "auction_title": "Pieni pala Lappia tienvarrelta * osuudet yhteisiin * Lompolo * vaunuparkki taukopaikka puuhapalsta",
+    "url": "https://huutomylly.fi/huutokaupat/pieni-pala-lappia-tienvarrelta-osuudet-yhteisiin-lompolo-vaunuparkki-taukopaikka-puuhapalsta-43397",
+    "body": "Kittilän Lompolossa kerrottiin jättiläisistä, jotka asuivat kylän lähellä ja kiusasivat kyläläisiä. Jättiläisiä kutsuttiin staaloiksi, ja paikallinen tarinaperinne sijoittaa niiden asuinpaikan Taalonorkumaan. Kylän voimamies Väkevä-Tuomas voitti staalot, mutta kertomuksessa voittoa ei ratkaissut pelkkä voima: Tuomas käytti myös viekkautta.\n\nSamuli Paulaharju tallensi kertomuksen Väkevä-Tuomaksesta, ja se julkaistiin vuonna 1922 teoksessa *Lapin muisteluksia*. Taalonorkuman nimi sitoo jättiläistarinan juuri Lompoloon. Kylän oma nimi puolestaan tulee Lompolojärvestä, jonka rannalla kylä sijaitsee.",
+    "sources": {
+      "https://kittila.fi/kunta-ja-paatoksenteko/tietoa-kittilasta/kylat/lompolo?utm_source=openai": "Lompolo | Kittilä",
+      "https://www.kittilankylat.fi/pulju-lompolo/content/paikannimist%C3%A4?utm_source=openai": "Paikannimistä | Pulju-Lompolon kylä",
+      "https://kittila.fi/sites/default/files/2022-03/Lompolon%20kyl%C3%A4kyltti.pdf?utm_source=openai#page=1": "lompolo_versio6R.eps"
+    },
+    "published": "2026-12-03T13:05:50.453850+02:00",
+    "deadline": "2026-12-08T18:30:00+02:00",
     "status": "active",
     "fact_checked": true,
     "editorial_version": 5
