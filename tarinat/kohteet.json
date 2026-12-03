@@ -63,5 +63,21 @@
     "status": "active",
     "fact_checked": true,
     "editorial_version": 5
+  },
+  "43444": {
+    "id": "43444",
+    "title": "Vaskojoen suisto ja sen vedenalaiset kasvit",
+    "auction_title": "Laksivaara Laksimuotkevárri Läkseemyeđhivääri * virtaveden uoma * pala kairaa * Anár Sápmi",
+    "url": "https://huutomylly.fi/huutokaupat/laksivaara-laksimuotkevarri-lakseemyedhivaari-virtaveden-uoma-pala-kairaa-anar-sapmi-43444",
+    "body": "Inarissa Laksivaara on merkitty vesillä suunnistamisen karttaan Vaskojoen ja Laksivaaranlammen tuntumaan. Vaskojoen alajuoksulla joki levittäytyy suistoksi, joka kuuluu Kettujoki–Vaskojoen Natura-alueeseen. Samaan alueeseen kuuluvat myös Kettujoki ja siihen liittyvät suot. Natura-alueen jokirannat ovat enimmäkseen tulvanevoja ja saraluhtia, ja jokien sivulampareissa kasvaa järvikortetta ja järvikaislaa. Kasvillisuus ei kuitenkaan rajoitu rannoille ja lampareisiin: Vaskojoesta on löydetty kaksi veden alla kasvavaa lajia, uposvesitähti ja merivita.",
+    "sources": {
+      "https://suomenmelontakouluttajat.fi/gallery/data-documents-SMK-Suunnistaminen-vesilla-20140105.pdf": "https://suomenmelontakouluttajat.fi/gallery/data-documents-SMK-Suunnistaminen-vesilla-20140105.pdf",
+      "https://www.ymparisto.fi/fi/luonto-vesistot-ja-meri/luonnon-monimuotoisuus/suojelu-ennallistaminen-ja-luonnonhoito/natura-2000-alueet/kettujoki-vaskojoki?utm_source=openai": "KETTUJOKI-VASKOJOKI"
+    },
+    "published": "2026-12-03T23:38:34.934835+02:00",
+    "deadline": "2026-12-06T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
   }
 }
