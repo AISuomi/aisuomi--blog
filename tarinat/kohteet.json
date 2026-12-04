@@ -79,5 +79,39 @@
     "status": "active",
     "fact_checked": true,
     "editorial_version": 5
+  },
+  "43396": {
+    "id": "43396",
+    "title": "Lompolon voimamies ja viimeinen taalo",
+    "auction_title": "Pala Lappia * n.46900m2 * osuudet yhteisiin * Lompolo * metsämaa, suo, taukopaikka puuhapalsta",
+    "url": "https://huutomylly.fi/huutokaupat/pala-lappia-n46900m2-osuudet-yhteisiin-lompolo-metsamaa-suo-taukopaikka-puuhapalsta-43396",
+    "body": "Kittilän Lompolon kylä sai nimensä Lompolojärvestä, jonka rannalla se sijaitsee. Kylän kansanperinteessä toinen paikannimi, Taalonorkuma, liittyy yksisilmäisiin jättiläisiin. Niitä kutsuttiin staaloiksi tai taaloiksi, ja niiden kerrottiin asuneen Taalonorkumassa.\n\nSamuli Paulaharjun tallentamassa kertomuksessa viimeisen taalon voittaa kylän oma voimamies Väkevä-Tuomas. Paulaharju käyttää seudusta nimeä Tepastolompolo. Kertomus julkaistiin hänen teoksessaan *Lapin muisteluksia*, jonka ensipainos ilmestyi vuonna 1922. Tarinan voittaja ei siis ole toinen jättiläinen vaan kyläläinen.",
+    "sources": {
+      "https://kittila.fi/sites/default/files/2022-03/Lompolon%20kyl%C3%A4kyltti.pdf?utm_source=openai#page=1": "lompolo_versio6R.eps",
+      "https://www.kittilankylat.fi/pulju-lompolo/content/paikannimist%C3%A4?utm_source=openai": "Paikannimistä | Pulju-Lompolon kylä",
+      "https://www.doria.fi/bitstream/handle/10024/59680/1922_f436682.pdf?utm_source=openai#page=65": "<visual_element id=\"e1\">"
+    },
+    "published": "2026-12-04T13:08:22.392971+02:00",
+    "deadline": "2026-12-08T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
+  },
+  "43395": {
+    "id": "43395",
+    "title": "Väkevä-Tuomas ja Lompolon yksisilmäiset jättiläiset",
+    "auction_title": "Syvä-Tepastojoki rantaa * pieni määräala joenvarrelta * osuudet yhteisiin * Lompolo",
+    "url": "https://huutomylly.fi/huutokaupat/syva-tepastojoki-rantaa-pieni-maaraala-joenvarrelta-osuudet-yhteisiin-lompolo-43395",
+    "body": "Kittilän Lompolon kylä sijaitsee Lompolojärven rannalla. Kylän kansanperinteessä kerrotaan yksisilmäisistä jättiläisistä, joita kutsuttiin staaloiksi tai taaloiksi. Paikallisissa kertomuksissa jättiläisten asuinpaikaksi mainitaan Taalonorkuma.\n\nSamuli Paulaharjun tallentamassa tarinassa staalot saavat vastaansa Lompolon kylässä asuvan Väkevä-Tuomaan. Nimensä mukaisesti Tuomas käyttää voimaa, mutta pelkkään voimaan hän ei turvaudu: hän päihittää jättiläiset sekä voimalla että viekkaudella. Tarina julkaistiin Paulaharjun teoksessa *Lapin muisteluksia*, jonka ensipainos ilmestyi vuonna 1922.",
+    "sources": {
+      "https://kittila.fi/sites/default/files/2022-03/Lompolon%20kyl%C3%A4kyltti.pdf?utm_source=openai#page=1": "lompolo_versio6R.eps",
+      "https://www.kittilankylat.fi/pulju-lompolo/content/paikannimist%C3%A4?utm_source=openai": "Paikannimistä | Pulju-Lompolon kylä",
+      "https://www.gutenberg.org/cache/epub/57770/pg57770-images.html?utm_source=openai": "Lapin muisteluksia"
+    },
+    "published": "2026-12-04T13:10:45.498115+02:00",
+    "deadline": "2026-12-08T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
   }
 }
