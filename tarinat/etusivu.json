@@ -1,5 +1,12 @@
 [
   {
+    "id": "43443",
+    "title": "Ulkuniemen kiviesineet kertoivat kivikautisesta asuinpaikasta",
+    "intro": "Alemman Akujärven kaakkoisrannalla, Ivalon itäpuolella, sijaitsee kivikautinen asuinpaikka nimeltä Pikkukenttä länsi. Ulkuniemessä sijaitseva paikka tuli arkeologien tietoon vuonna…",
+    "url": "/tarinat/43443.html",
+    "deadline": "2026-12-13T18:30:00+02:00"
+  },
+  {
     "id": "43395",
     "title": "Väkevä-Tuomas ja Lompolon yksisilmäiset jättiläiset",
     "intro": "Kittilän Lompolon kylä sijaitsee Lompolojärven rannalla. Kylän kansanperinteessä kerrotaan yksisilmäisistä jättiläisistä, joita kutsuttiin staaloiksi tai taaloiksi. Paikallisissa k…",
@@ -12,12 +19,5 @@
     "intro": "Kittilän Lompolon kylä sai nimensä Lompolojärvestä, jonka rannalla se sijaitsee. Kylän kansanperinteessä toinen paikannimi, Taalonorkuma, liittyy yksisilmäisiin jättiläisiin. Niitä…",
     "url": "/tarinat/43396.html",
     "deadline": "2026-12-08T18:30:00+02:00"
-  },
-  {
-    "id": "43444",
-    "title": "Vaskojoen suisto ja sen vedenalaiset kasvit",
-    "intro": "Inarissa Laksivaara on merkitty vesillä suunnistamisen karttaan Vaskojoen ja Laksivaaranlammen tuntumaan. Vaskojoen alajuoksulla joki levittäytyy suistoksi, joka kuuluu Kettujoki–V…",
-    "url": "/tarinat/43444.html",
-    "deadline": "2026-12-06T18:30:00+02:00"
   }
 ]

@@ -113,5 +113,22 @@
     "status": "active",
     "fact_checked": true,
     "editorial_version": 5
+  },
+  "43443": {
+    "id": "43443",
+    "title": "Ulkuniemen kiviesineet kertoivat kivikautisesta asuinpaikasta",
+    "auction_title": "Akujärvi Áhujävri Tuhkavaara Kunnâváárááš * metsämääräala * Optio Inarin yhteismetsään * Ivalo Avvil",
+    "url": "https://huutomylly.fi/huutokaupat/akujarvi-ahujavri-tuhkavaara-kunnavaaraas-metsamaaraala-optio-inarin-yhteismetsaan-ivalo-avvil-43443",
+    "body": "Alemman Akujärven kaakkoisrannalla, Ivalon itäpuolella, sijaitsee kivikautinen asuinpaikka nimeltä Pikkukenttä länsi. Ulkuniemessä sijaitseva paikka tuli arkeologien tietoon vuonna 1949, kun opettaja Erkki Ansa lähetti J. O. Katajamaan löytämiä kiviesineitä Muinaistieteelliselle toimikunnalle. Löytöjen joukossa oli rombinuija ja kappale laakahioimesta. Katajamaan löydöt ja Ansan lähetys toivat Ulkuniemen osaksi Akujärven seudun arkeologista tutkimusta. Pikkukenttä lännen kaivauksia johti arkeologi Aki Arponen 5. kesäkuuta – 5. heinäkuuta 1990.",
+    "sources": {
+      "https://www.kyppi.fi/palveluikkuna/mjreki/read/asp/r_kohde_det.aspx?KOHDE_ID=148010451": "Kulttuuriympäristön palveluikkuna",
+      "https://www.kyppi.fi/palveluikkuna/raportti/read/asp/hae_liite.aspx?id=102263&kansio_id=148&ttyyppi=pdf#page=3": "JOHDANTO\n\nTutkimuskohde, Inari 451 Akujärvi Pikkuk",
+      "https://www.kyppi.fi/palveluikkuna/mjhanke/read/asp/r_hanke_det.aspx?HANKE_ID=5823": "Kulttuuriympäristön palveluikkuna"
+    },
+    "published": "2026-12-05T04:32:59.827705+02:00",
+    "deadline": "2026-12-13T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
   }
 }
