@@ -130,5 +130,38 @@
     "status": "active",
     "fact_checked": true,
     "editorial_version": 5
+  },
+  "42607": {
+    "id": "42607",
+    "title": "Paasikosken myllyllä on mahdollinen rakennusvuosi: 1889",
+    "auction_title": "Kaihlasjärvi Risujärvi välistä pala rantaa. Kainuun korpea. Pehmosta maata. Voi pessimistikin pettyä",
+    "url": "https://huutomylly.fi/huutokaupat/kaihlasjarvi-risujarvi-valista-pala-rantaa-kainuun-korpea-pehmosta-maata-voi-pessimistikin-pettya-42607",
+    "body": "Puolangan Lylyjoen varrella sijaitsevan Paasikosken hierinmyllyn rakennusvuotta ei tiedetä varmasti. Museoviraston mukaan mylly on saatettu rakentaa vuonna 1889. Paasikosken mylly on osa Kainuun puromyllyjen valtakunnallisesti merkittävää rakennettua kulttuuriympäristöä. Myllykokonaisuuteen kuuluu myös hirsinen arkkupato. Paasikosken rakennushistoriassa on lisäksi yksityiskohta, jossa on helppo sekoittaa kaksi rakennusta: myllysauna ja havulaavu. Rekonstruktio ei esitä myllysaunaa, vaan havulaavua, joka rakennettiin saunan tilalle.",
+    "sources": {
+      "https://www.rky.fi/read/asp/r_kohde_det.aspx?KOHDE_ID=1293": "RKY  ι  Kohdetiedot",
+      "https://www.doria.fi/bitstream/handle/10024/134460/AY397%20Vaarojen%20k%C3%A4tk%C3%B6ist%C3%A4.pdf?isAllowed=y&sequence=2&utm_source=openai#page=72": "A l u e e l l i s e t  y m p ä r i s t ö j u l k a i s u t"
+    },
+    "published": "2026-12-05T14:06:29.102662+02:00",
+    "deadline": "2026-12-09T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
+  },
+  "43122": {
+    "id": "43122",
+    "title": "Palojoensuun kirkon hirret tulivat Markkinasta vesitse",
+    "auction_title": "Palojoki Bálojohka paikka polun varrelta *osuudet yhteisiin *optio yhteismetsään!* Kotimaa Alamuotka",
+    "url": "https://huutomylly.fi/huutokaupat/palojoki-balojohka-paikka-polun-varrelta-osuudet-yhteisiin-optio-yhteismetsaan-kotimaa-alamuotka-43122",
+    "body": "Palojoensuun kirkon tarina alkaa Markkinasta, jossa vanha kirkko purettiin. Enontekiön kunnan kyläesittelyn mukaan puretun kirkon hirret uitettiin vesireittiä pitkin Palojoensuuhun. Enontekiön seurakunnan historiikki kertoo, että niistä rakennettiin Palojoensuuhun kirkko vuonna 1827. Saman kirkon tarinaan kuuluu siis kaksi kylää: toisessa kirkko purettiin, toisessa se rakennettiin uitetuista hirsistä. Palojoensuun vanhalla kirkkopaikalla kirkon sijainnista kertoo peruskiveys. Museoviraston muinaisjäännösrekisteri mainitsee peruskiveyksen lisäksi kirkkopaikalla hautausmaan, ristejä ja muistomerkin.",
+    "sources": {
+      "https://enontekio.fi/media/muut/enontekion-kylaesittelyt/enontekion_kylat_kylaesittelyt.pdf#page=13": "# PALOJOENSUU",
+      "https://enontekionseurakunta.fi/tietoa-meista/historia/?utm_source=openai": "Historia / Historiijá - Enontekiön seurakunta",
+      "https://www.kyppi.fi/palveluikkuna/mjreki/read/asp/r_kohde_det.aspx?KOHDE_ID=47500006": "Kulttuuriympäristön palveluikkuna"
+    },
+    "published": "2026-12-05T14:07:11.440208+02:00",
+    "deadline": "2026-12-10T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
   }
 }
