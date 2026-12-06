@@ -163,5 +163,54 @@
     "status": "active",
     "fact_checked": true,
     "editorial_version": 5
+  },
+  "43121": {
+    "id": "43121",
+    "title": "Paikannimet kertovat Suonttavaaran talvikylästä",
+    "auction_title": "Palojoki Bálojohka rannalta pala Lappia * Kotimaa Ruovttueanan Alamuotka * Eanodat",
+    "url": "https://huutomylly.fi/huutokaupat/palojoki-balojohka-rannalta-pala-lappia-kotimaa-ruovttueanan-alamuotka-eanodat-43121",
+    "body": "Suonttajärven lähistöllä kaksi paikannimeä kertoo, missä Suonttavaaran talvikylä sijaitsi: Markkinasijajärvi ja Markkinasijakenttä. Nimet tuovat esiin yhden talvikylien tehtävistä, markkinat. Talvikylissä ei kuitenkaan kokoonnuttu vain kaupankäyntiin, vaan niissä käytiin myös käräjiä ja solmittiin avioliittoja.\n\nPalojoen varrella sijaitsevan Suonttajärven nimessä puolestaan kuuluu Suonttavaara, yksi Enontekiön historiallisista saamelaiskylistä eli siidoista. Järvi sai nimensä siidalta, jonka talvikylä sijaitsi Suonttavaarassa. Palojoki, pohjoissaameksi Bálojohka, rajaa osan Tarvantovaaran erämaan itäreunasta.",
+    "sources": {
+      "https://julkaisut.metsa.fi/wp-content/uploads/sites/2/2022/05/jyppyran_peurapolku.pdf#page=2": "Jyppyrän Peurapolku",
+      "https://www.enontekio.fi/media/muut/enontekion-kylaesittelyt/enontekion_kylat_kylaesittelyt.pdf?utm_source=openai#page=12": "# SUONTTJÄRVI",
+      "https://julkaisut.metsa.fi/wp-content/uploads/sites/2/2017/03/a140.pdf": "Microsoft Word - juttu_27.doc"
+    },
+    "published": "2026-12-06T04:25:21.123395+02:00",
+    "deadline": "2026-12-13T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
+  },
+  "42596": {
+    "id": "42596",
+    "title": "Myllymaan tulvapelloille kerääntyy satoja taveja",
+    "auction_title": "Myllymaa Kurtakko *n.100000m2 määräala *suo, soistuva, suomainen *umpihankikelkkailu suopotkupallo",
+    "url": "https://huutomylly.fi/huutokaupat/myllymaa-kurtakko-n100000m2-maaraala-suo-soistuva-suomainen-umpihankikelkkailu-suopotkupallo-42596",
+    "body": "Kolarin Kurtakon kylän seudulla sijaitsevan Myllymaan tulvapelloilta on kirjattu kevätmuutolla jopa 700 tavin kerääntymä. Lapin yliopiston Arktisen keskuksen selvityksessä on Myllymaalta myös havainto 300 telkän kerääntymästä. Tulvapellot ovat maakunnallisesti merkittävä levähdyspaikka niin vesilinnuille kuin kahlaajille. Peltojen lisäksi lintualueeseen kuuluu pieni lampi. Kaikki alueen linnut eivät ole läpikulkumatkalla: Lapin lintutieteellisen yhdistyksen selvityksen mukaan Myllymaan pesimälajeihin kuuluvat mustakurkku-uikku ja tukkasotka.",
+    "sources": {
+      "https://mapcarta.com/13636232": "Myllymaa Map - Locality - Kolari, Finnish Lapland, Finland",
+      "https://lauda.ulapland.fi/bitstream/handle/10024/62221/Lapin_tarkeat_lintualueet_pdfA.pdf?isAllowed=y&sequence=2&utm_source=openai#page=15": "# Lapin tärkeät lintualueet",
+      "https://storage.googleapis.com/tiedostot-birdlife-fi/alueet/maali/lly-maaliraportti.pdf?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=371242900387-compute%40developer.gserviceaccount.com%2F20261101%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261101T230947Z&X-Goog-Expires=900&X-Goog-Signature=e12b0e210b99432cad6ab23b3173c57035abbfc2afa7fbcf24f83ba84803206ddb84f312bace042a910a89d5b8778ade7f1ed4502ae0b7dd7cd01ecba52b9d6693e4047cc4f23189c641ca6d8ebbb2684f042b663e37edc229d185cec644bacac44173d5134e30d67acb5a199a6c555bb23198efe86d1022c2e85dc8f7cb288cc8d2fed5460ad4d4d811533463ec057097fcf155d6e4d1a48c2b76b94b7f53968a4483ddc3c5669f0db3b53b82261f84a0949bbfc7d2488bb2b058759c55a4876fa454987319c87b1476276788ae50a6189697019a8b46629190c49246bd3cb45744e18aae6b45f99ac335cca574e361f68f3cbdbc76058243081e29d638cd59&X-Goog-SignedHeaders=host&response-content-disposition=inline%3B+filename%3D%22lly-maaliraportti.pdf%22&utm_source=openai#page=2": "LAPIN MAAKUNNALLISESTI TÄRKEÄT LINTUALUEET"
+    },
+    "published": "2026-12-06T04:26:12.077214+02:00",
+    "deadline": "2026-12-13T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
+  },
+  "43469": {
+    "id": "43469",
+    "title": "Suosta raivatut pellot Rautusjärven rannalla",
+    "auction_title": "Rautuskylä * Vuotkimarova rinteeltä n.5000m2 määräala * osuudet yhteisiin * pala Lappia *",
+    "url": "https://huutomylly.fi/huutokaupat/rautuskyla-vuotkimarova-rinteelta-n5000m2-maaraala-osuudet-yhteisiin-pala-lappia-43469",
+    "body": "Kittilän Rauduskylässä eli Rautuskylässä talot ja pellot muodostavat nauhan Rautusjärven etelä- ja länsirannalle. Osa rantakylän pelloista raivattiin suosta. Pellot kertovat näin paitsi siitä, mihin viljely sijoittui, myös siitä, miten maastoa muokattiin viljelyä varten. Väljät pihapiirit asettuvat loivasti kumpuilevaan maastoon ja avautuvat järvelle. Kylän vanhat talonpoikaisrakennukset ovat pääosin 1800-luvun lopulta ja 1900-luvun alkupuolelta. Ne ovat osa samaa rantamaisemaa, jossa talot ja viljelysmaat vuorottelevat.",
+    "sources": {
+      "https://kittila.fi/sites/default/files/2021-09/Kaavaselostus%2C%20sivut%2071-79.pdf#page=4": "Microsoft Word - Levi OYK Selostus 25.02.2008.doc"
+    },
+    "published": "2026-12-06T04:26:59.124414+02:00",
+    "deadline": "2026-12-15T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
   }
 }
