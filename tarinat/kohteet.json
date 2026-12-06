@@ -43,7 +43,7 @@
     },
     "published": "2026-12-03T13:04:29.621987+02:00",
     "deadline": "2026-12-06T18:30:00+02:00",
-    "status": "unknown",
+    "status": "ended",
     "fact_checked": true,
     "editorial_version": 5
   },
@@ -76,7 +76,7 @@
     },
     "published": "2026-12-03T23:38:34.934835+02:00",
     "deadline": "2026-12-06T18:30:00+02:00",
-    "status": "unknown",
+    "status": "ended",
     "fact_checked": true,
     "editorial_version": 5
   },
