@@ -212,5 +212,56 @@
     "status": "active",
     "fact_checked": true,
     "editorial_version": 5
+  },
+  "43501": {
+    "id": "43501",
+    "title": "Saviastialöytö ajoittaa Kenttälammen kivikautisen asuinpaikan",
+    "auction_title": "Puolenhehtaarin metsämääräala * rajanaapurina Sallan kansallispuisto * Yhteisosuudet * Onkamojärvi",
+    "url": "https://huutomylly.fi/huutokaupat/puolenhehtaarin-metsamaaraala-rajanaapurina-sallan-kansallispuisto-yhteisosuudet-onkamojarvi-43501",
+    "body": "Sallassa Onkamojärven pohjoisrannan Kirilahti ja Sotiniemi kuuluvat Sallan kansallispuistoon. Järven etelärannan seudulla, Kenttälammen lounaispuolella, on puolestaan jälki kivikautisesta asutuksesta. Kenttälammen asuinpaikkaa tutkittiin arkeologisissa kaivauksissa vuonna 1993. Asuinpaikan ajoituksen kannalta ratkaiseva tieto saatiin saviastialöydöstä. Se ei kerro vain siitä, että paikalta on löydetty keramiikkaa, vaan antaa myös kiinnekohdan asutuksen ajoittamiseen: löydön perusteella Kenttälammen asuinpaikka on ajoitettu noin vuoteen 5000 eaa.",
+    "sources": {
+      "https://www.metsa.fi/wp-content/uploads/2023/01/sallan_kansallispuiston_hoito_-ja_kayttosuunnitelma_lausunnolle.pdf?utm_source=openai#page=16": "Sallan kansallispuiston hoito- ja käyttösuunnitelma",
+      "https://www.doria.fi/bitstream/handle/10024/193754/Raportteja_58_2025.pdf?isAllowed=y&sequence=5&utm_source=openai#page=27": "Sallan arvokkaat harjualueet",
+      "https://helda.helsinki.fi/server/api/core/bitstreams/55438336-c55c-4672-95e2-01625a257947/content?utm_source=openai#page=34": "# Asutushistorian arkeologiset pääpiirteet"
+    },
+    "published": "2026-12-07T04:38:26.842422+02:00",
+    "deadline": "2026-12-16T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
+  },
+  "43477": {
+    "id": "43477",
+    "title": "Närängänvaaran rehevyys juontuu kallioperästä",
+    "auction_title": "Lumiaho Rytilehto * pieni määräala peltoa & metsää tienvarrelta * yhteisosuudet",
+    "url": "https://huutomylly.fi/huutokaupat/lumiaho-rytilehto-pieni-maaraala-peltoa-metsaa-tienvarrelta-yhteisosuudet-43477",
+    "body": "Närängänvaaran vanhojen metsien poikkeuksellisen rehevän kasvillisuuden selitys löytyy kallioperästä. Vaaran kallioperä on ultraemäksinen, ja sillä esiintyy myös harvinaisia ja uhanalaisia lajeja. Närängänvaara on yksi Etelä-Kuusamon vanhojen metsien neljästä osa-alueesta. Kolme muuta ovat Virmajoki, Romevaara ja Pajupuronsuo.\n\nVaaran lounaispuolella maisema on toisenlainen. Siellä levittäytyy Hyöteikönsuo, laaja aapasuo, joka näyttää kevättulvan huipulla järveltä. Vaikutelma syntyy siitä, että tulvavesi peittää suon alleen.",
+    "sources": {
+      "https://doria.fi/bitstream/handle/10024/131017/Alueelliset_ymp%C3%A4rist%C3%B6julkaisut_153.pdf?isAllowed=y&sequence=2&utm_source=openai#page=24": "Paastousvaara, Joutenlehto ja Kotalehto, toimenpidekieltoalueen länsipuolella Mäntyvaara, Pitkäaho ja Takamurto - Olkiaho. Korkeimmat drumliinit ovat Joutenlehdon - Visavaaran toimenpidekieltoalueella sijaitseva Paastousvaara ja Virmajoen eteläpuolella oleva Kinnusenvaara, jotka kohoavat ympäristöstään 35 metriä.",
+      "https://www.ymparisto.fi/fi/luonto-vesistot-ja-meri/luonnon-monimuotoisuus/suojelu-ennallistaminen-ja-luonnonhoito/natura-2000-alueet/etela-kuusamon-metsat?utm_source=openai": "Etelä-Kuusamon metsät",
+      "https://julkaisut.metsa.fi/wp-content/uploads/sites/2/2022/05/narankafineng.pdf#page=1": "Närängän luonnonmetsän alue-esite - Näränkä Natural Forests Brochure"
+    },
+    "published": "2026-12-07T04:39:24.661000+02:00",
+    "deadline": "2026-12-17T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
+  },
+  "43562": {
+    "id": "43562",
+    "title": "Ala-Kittilän asutus keskittyi Parvajoen suulle",
+    "auction_title": "Ala-Kittilä *määräala soidensuojelualueen & virtaveden rajalta *yhteisosuudet *suomainen metsämaa",
+    "url": "https://huutomylly.fi/huutokaupat/ala-kittila-maaraala-soidensuojelualueen-virtaveden-rajalta-yhteisosuudet-suomainen-metsamaa-43562",
+    "body": "Vuoden 1648 kartoissa Ala-Kittilän asutus keskittyy kohtaan, jossa Parvajoki laskee Ounasjokeen. Vuoden 1696 verokirja antaa toisen näkymän jokivarren asutukseen: Ala-Kittilään merkittiin kolme verotaloa, Kittilän kirkonkylään yksi. Ala-Kittilän talot sijaitsivat pohjois–eteläsuuntaisen Vanhatien varrella, eikä kylään muodostunut tiivistä keskustaa. Vaikka Ala-Kittilä sijaitsee kirkonkylän eteläosassa, Kittilän kunnan rakennuskulttuuriselvitys tunnistaa sen omaksi kylämaisemakseen Ounasjoen länsirannalla.",
+    "sources": {
+      "https://www.doria.fi/bitstream/handle/10024/137743/2843tie.pdf?isAllowed=y&sequence=1#page=23": "22 — Yleisten teiden ympäristön tilaselvitys - Maaseututaajamat",
+      "https://kittila.fi/sites/default/files/2021-09/Kirkonkyl%C3%A4n%20osayleiskaavan%20kaavaselostus.pdf?utm_source=openai#page=21": "Microsoft Word - Kittila_OYK_kaavaselostus_KV26032012.doc",
+      "https://kittila.fi/sites/default/files/2022-03/Kaavaselostus%20Alakittil%C3%A4n%20asemakaavaluonnos.pdf?utm_source=openai#page=9": "FCG FINNISH CONSULTING GROUP OY  Selostus, luonnos  6 (67)"
+    },
+    "published": "2026-12-07T04:40:04.765124+02:00",
+    "deadline": "2026-12-20T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
   }
 }
