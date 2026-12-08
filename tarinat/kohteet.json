@@ -294,5 +294,21 @@
     "status": "active",
     "fact_checked": true,
     "editorial_version": 5
+  },
+  "43434": {
+    "id": "43434",
+    "title": "Konttajärvi säästyi Lapin sodan poltoilta",
+    "auction_title": "Sivakkajärvi rannalta määräala *osuudet yhteisiin *passipaikka, tukikohta *pala Lappia * Konttajärvi",
+    "url": "https://huutomylly.fi/huutokaupat/sivakkajarvi-rannalta-maaraala-osuudet-yhteisiin-passipaikka-tukikohta-pala-lappia-konttajarvi-43434",
+    "body": "Pellon kunnan historiikissa Konttajärvi erottuu muista kylistä: se oli kunnan ainoa kylä, joka säästyi vetäytyvän Saksan armeijan tekemiltä poltoilta. Muualla Pellossa poltoilta säästyi yksittäisiä rakennuksia. Konttajärven vanhimmat rakennukset ovat 1800-luvun lopulta ja 1900-luvun alkupuolelta. Kylän keskus on järven pohjoisrannalla, ja viljelysten keskellä perinteiset pihapiirit muodostavat rantaa seuraavan nauhan. Lapin sodan tuhoista kertovassa Pellon historiassa Konttajärven kohdalla poikkeus ei siis ollut yksittäinen talo, vaan kokonainen järvikylä.",
+    "sources": {
+      "https://www.pello.fi/kunta-ja-hallinto/pellon-historiaa.html": "Pellon historiaa - Pellon kunta",
+      "https://www.ymparisto.fi/sites/default/files/documents/Hirvasj%C3%A4rven%20tuulivoimahanke_YVA-selostus.pdf#page=160": "Hirvasjärven tuulivoimahanke - YVA-selostus"
+    },
+    "published": "2026-12-08T17:38:51.769766+02:00",
+    "deadline": "2026-12-20T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
   }
 }
