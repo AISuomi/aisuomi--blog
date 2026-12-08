@@ -60,7 +60,7 @@
     },
     "published": "2026-12-03T13:05:50.453850+02:00",
     "deadline": "2026-12-08T18:30:00+02:00",
-    "status": "active",
+    "status": "unknown",
     "fact_checked": true,
     "editorial_version": 5
   },
@@ -93,7 +93,7 @@
     },
     "published": "2026-12-04T13:08:22.392971+02:00",
     "deadline": "2026-12-08T18:30:00+02:00",
-    "status": "active",
+    "status": "unknown",
     "fact_checked": true,
     "editorial_version": 5
   },
@@ -110,7 +110,7 @@
     },
     "published": "2026-12-04T13:10:45.498115+02:00",
     "deadline": "2026-12-08T18:30:00+02:00",
-    "status": "active",
+    "status": "unknown",
     "fact_checked": true,
     "editorial_version": 5
   },
@@ -260,6 +260,37 @@
     },
     "published": "2026-12-07T04:40:04.765124+02:00",
     "deadline": "2026-12-20T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
+  },
+  "43435": {
+    "id": "43435",
+    "title": "Lapin sodan tuhoilta säästynyt Konttajärvi",
+    "auction_title": "Tienvarrelta määräala * osuudet yhteisiin * vaunuparkki, touhutontti, tukikohta * Konttajärvi",
+    "url": "https://huutomylly.fi/huutokaupat/tienvarrelta-maaraala-osuudet-yhteisiin-vaunuparkki-touhutontti-tukikohta-konttajarvi-43435",
+    "body": "Pellon Konttajärvellä kylän perinteiset pihapiirit muodostavat viljelysten keskellä nauhan, joka kiertää järven rantaa. Kylän vanhimmat rakennukset ovat 1800-luvun lopulta ja 1900-luvun alkupuolelta. Konttajärven historiaan kuuluu myös se, mitä kylässä ei tapahtunut: se säästyi Lapin sodassa saksalaisten poltetun maan taktiikan tuhoilta. Sotahistorian rinnalla kylästä kertoo sen rakenne. Järven ranta, viljelykset ja pihapiirit eivät ole maisemassa irrallisia, vaan yhdessä ne piirtävät esiin järvikylän nauhamaisen muodon.",
+    "sources": {
+      "https://www.finna.fi/Record/lapinkirjasto.485788?lng=fi&utm_source=openai": "Konttajärven kyläkirja : kolme vuosisataa maan, metsän ja hengen viljelyä | Lapin kirjasto | Finna.fi",
+      "https://www.ymparisto.fi/sites/default/files/documents/Hirvasj%C3%A4rven%20tuulivoimahanke_YVA-selostus.pdf#page=160": "Hirvasjärven tuulivoimahanke - YVA-selostus"
+    },
+    "published": "2026-12-08T05:37:01.389445+02:00",
+    "deadline": "2026-12-20T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
+  },
+  "43478": {
+    "id": "43478",
+    "title": "Kattilamaan dyynikaaret kertovat tuulen suunnan",
+    "auction_title": "Kattilamaa Kurtakko * moottorikelkkareitin varrelta n.5000m2 määräala suota ja metsämaata",
+    "url": "https://huutomylly.fi/huutokaupat/kattilamaa-kurtakko-moottorikelkkareitin-varrelta-n5000m2-maaraala-suota-ja-metsamaata-43478",
+    "body": "Kolarin ja Kurtakon välisen tien seudulla Kattilamaassa on pitkänomainen dyyniketju. Valtakunnallisen inventoinnin mukaan ketju koostuu kahdesta tai kolmesta loivasti U:n muotoisesta hiekkadyynistä. Niiden kaaret avautuvat länsiluoteeseen, samaan suuntaan, josta tuuli puhalsi dyynien muodostuessa.\n\nDyynit syntyivät muinaisen Muonionjoen ja Ylläsjoen yhtymäkohdan suistoon. Mannerjäätikön vetäytyessä suiston pinta paljastui Ancylusjärven veden alta. Tuuli kasasi paljastuneen suiston hiekkaa selänteiksi, joiden kaarista voi päätellä, mistä suunnasta tuuli puhalsi.",
+    "sources": {
+      "https://wwwd3.ymparisto.fi/d3/Tuura/pdf/TUU-13-170.pdf#page=1": "# KARHAKKALEHTO – Kolari"
+    },
+    "published": "2026-12-08T05:38:46.300824+02:00",
+    "deadline": "2026-12-22T18:30:00+02:00",
     "status": "active",
     "fact_checked": true,
     "editorial_version": 5
