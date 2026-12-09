@@ -60,7 +60,7 @@
     },
     "published": "2026-12-03T13:05:50.453850+02:00",
     "deadline": "2026-12-08T18:30:00+02:00",
-    "status": "unknown",
+    "status": "ended",
     "fact_checked": true,
     "editorial_version": 5
   },
@@ -93,7 +93,7 @@
     },
     "published": "2026-12-04T13:08:22.392971+02:00",
     "deadline": "2026-12-08T18:30:00+02:00",
-    "status": "unknown",
+    "status": "ended",
     "fact_checked": true,
     "editorial_version": 5
   },
@@ -110,7 +110,7 @@
     },
     "published": "2026-12-04T13:10:45.498115+02:00",
     "deadline": "2026-12-08T18:30:00+02:00",
-    "status": "unknown",
+    "status": "ended",
     "fact_checked": true,
     "editorial_version": 5
   },
@@ -143,7 +143,7 @@
     },
     "published": "2026-12-05T14:06:29.102662+02:00",
     "deadline": "2026-12-09T18:30:00+02:00",
-    "status": "active",
+    "status": "unknown",
     "fact_checked": true,
     "editorial_version": 5
   },
@@ -307,6 +307,22 @@
     },
     "published": "2026-12-08T17:38:51.769766+02:00",
     "deadline": "2026-12-20T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
+  },
+  "43502": {
+    "id": "43502",
+    "title": "Lapin sodalta säästyneet pihapiirit",
+    "auction_title": "Molkojärvi n.7300m2 pala lappia eniten tarjoavalle! * puuhapalsta piilopaikka metsä suo kaira Lappi",
+    "url": "https://huutomylly.fi/huutokaupat/molkojarvi-n7300m2-pala-lappia-eniten-tarjoavalle-puuhapalsta-piilopaikka-metsa-suo-kaira-lappi-43502",
+    "body": "Kittilän Molkojärven kylä sijaitsee samannimisen järven luoteisrannalla. Järveen viettävän rinteen ylä- ja keskiosissa peräpohjalaiset pihapiirit muodostavat ryppäitä. Niiden sijoittuminen rinteeseen on osa kylän rakennusperintöä, joka säästyi Lapin sodan tuhoilta.\n\nKylän vanha rakennuskanta on pääosin vuosilta 1860–1910. Rakennusvuodet ja pihapiirien sijainti kertovat kylästä eri asioita: vuosiluvut ajoittavat rakennuskannan, kun taas ryppäät näyttävät, miten pihapiirit sijoittuvat suhteessa toisiinsa ja järveen. Molkojärvellä Lapin sodalta säästynyt rakennusperintö hahmottuu näin yksittäisiä rakennuksia laajempana kokonaisuutena.",
+    "sources": {
+      "https://kittila.fi/kunta-ja-paatoksenteko/tietoa-kittilasta/kylat/molkojarvi?utm_source=openai": "Molkojärvi | Kittilä",
+      "https://www.lapinliitto.fi/wp-content/uploads/2020/11/Tunturi-Lapin-maakuntakaavaselostus-lainvoimainen.pdf?utm_source=openai#page=205": "selostus,yhdistelmä,VAL251109"
+    },
+    "published": "2026-12-09T03:55:29.452116+02:00",
+    "deadline": "2026-12-23T18:30:00+02:00",
     "status": "active",
     "fact_checked": true,
     "editorial_version": 5
