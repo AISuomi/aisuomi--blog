@@ -143,7 +143,7 @@
     },
     "published": "2026-12-05T14:06:29.102662+02:00",
     "deadline": "2026-12-09T18:30:00+02:00",
-    "status": "unknown",
+    "status": "ended",
     "fact_checked": true,
     "editorial_version": 5
   },
@@ -160,7 +160,7 @@
     },
     "published": "2026-12-05T14:07:11.440208+02:00",
     "deadline": "2026-12-10T18:30:00+02:00",
-    "status": "active",
+    "status": "unknown",
     "fact_checked": true,
     "editorial_version": 5
   },
@@ -323,6 +323,56 @@
     },
     "published": "2026-12-09T03:55:29.452116+02:00",
     "deadline": "2026-12-23T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
+  },
+  "42609": {
+    "id": "42609",
+    "title": "Paasikosken myllyn vieressä oli sauna",
+    "auction_title": "Aattoillaksi pukinkonttiin pettymyksiä. Kaihlasjärvi rannalta Kainuun korpea. ei saanu ees sukkia..",
+    "url": "https://huutomylly.fi/huutokaupat/aattoillaksi-pukinkonttiin-pettymyksia-kaihlasjarvi-rannalta-kainuun-korpea-ei-saanu-ees-sukkia-42609",
+    "body": "Puolangalla Lylyjoen varressa sijaitsee Paasikosken hierinmylly. Museoviraston mukaan mylly on saatettu rakentaa vuonna 1889, mutta rakennusvuosi ei ole varma. Myllykokonaisuuteen kuuluu hirsinen arkkupato. Myllyn vieressä seisova laavu puolestaan kertoo paikan historiasta: se on rekonstruktio havulaavusta, joka rakennettiin paikalla olleen saunan tilalle. Laavu ei siis ole kopio saunasta, vaan sen korvanneesta rakennelmasta. Saman paikan historiaan kuuluvat näin sekä sauna että kaksi laavua.",
+    "sources": {
+      "https://www.rky.fi/read/asp/r_kohde_det.aspx?KOHDE_ID=1293": "RKY  ι  Kohdetiedot",
+      "https://www.doria.fi/bitstream/handle/10024/134460/AY397%20Vaarojen%20k%C3%A4tk%C3%B6ist%C3%A4.pdf?isAllowed=y&sequence=2#page=72": "A l u e e l l i s e t  y m p ä r i s t ö j u l k a i s u t"
+    },
+    "published": "2026-12-10T07:48:32.369282+02:00",
+    "deadline": "2026-12-24T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
+  },
+  "43560": {
+    "id": "43560",
+    "title": "Kittilän puukirkko säästyi kirkonkylän tuhossa",
+    "auction_title": "n.9400m2 määräala tienvarrelta * osuudet yhteisiin alueisiin * touhutontti vaunuparkki puuhapalsta",
+    "url": "https://huutomylly.fi/huutokaupat/n9400m2-maaraala-tienvarrelta-osuudet-yhteisiin-alueisiin-touhutontti-vaunuparkki-puuhapalsta-43560",
+    "body": "Lapin sodassa vuonna 1944 Kittilän kirkonkylä tuhoutui lähes kokonaan. Puukirkko säästyi polttamiselta. Säästyneen kirkon rakennushistoriassa erottuu kaksi vaihetta: vuoden 1831 valmistuminen ja vuosien 1886–1887 laajennus. Kirkko rakennettiin pääosin Carl Ludvig Engelin suunnitelmien mukaan, ja vuoden 1831 kirkon pohja oli suorakaiteen muotoinen. Vuosien 1886–1887 laajennus ei pelkästään suurentanut puukirkkoa, vaan muutti myös sen pohjamuodon. Suorakaiteen muotoisesta kirkosta tehtiin laajennuksessa ristikirkko.",
+    "sources": {
+      "https://kittila.fi/sites/default/files/2023-07/Yl%C3%A4kittil%C3%A4n%20asemakaavaehdotus%20selostus%20ja%20liitteet.pdf?utm_source=openai#page=19": "Asemakaavan_selostus",
+      "https://www.kyppi.fi/palveluikkuna/mjreki/read/asp/r_kohde_det.aspx?KOHDE_ID=1000049354": "Kulttuuriympäristön palveluikkuna",
+      "https://www.kittilanseurakunta.fi/kirkko-ja-tilat/kirkko?utm_source=openai": "Kirkko - Kittilän seurakunta"
+    },
+    "published": "2026-12-10T07:49:05.412669+02:00",
+    "deadline": "2026-12-27T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
+  },
+  "43442": {
+    "id": "43442",
+    "title": "Kaksi järveä vaelluskalojen reitillä Pellossa",
+    "auction_title": "Sivakkajärvi rannalta määräala *osuudet yhteisiin *passipaikka, tukikohta *pala Lappia * Konttajärvi",
+    "url": "https://huutomylly.fi/huutokaupat/sivakkajarvi-rannalta-maaraala-osuudet-yhteisiin-passipaikka-tukikohta-pala-lappia-konttajarvi-43442",
+    "body": "Pellon Konttajärven kylän liepeillä sijaitseva Sivakkajärvi on pinta-alaltaan noin 48 hehtaaria. Noin 235 hehtaarin Konttajärvi on siihen verrattuna lähes viisi kertaa suurempi. Kalojen vaelluksen kannalta erikokoisilla järvillä on kuitenkin sama tehtävä: Tengeliönjoen kalatalousalueen selvitys tunnistaa kummankin vaelluskalojen nousuväyläksi.\n\nSamaan vesistöön kuuluu myös Konttajoki, jossa taimen kutee. Järvien ja joen tehtävät piirtävät vesistöstä toisenlaisen kuvan kuin pelkät pinta-alat: järvet ovat vaelluskalojen kulkureittejä, ja joki on taimenen lisääntymispaikka.",
+    "sources": {
+      "https://www.pello.fi/kunta-ja-hallinto/elinvoimaiset-kylat/konttajarvi.html?utm_source=openai": "Konttajärvi - Pellon kunta",
+      "https://www.jarviwiki.fi/wiki/Sivakkaj%C3%A4rvi": "Sivakkajärvi – Järvi-meriwiki",
+      "https://www.tengelionjoenkalatalousalue.fi/wp-content/uploads/2022/04/KHS-Tengeliojoen-KTA-esitys.pdf#page=18": "Tengeliöjoen kalatalousalueen käyttö- ja hoitosuunnitelma vuosille 2022-2032"
+    },
+    "published": "2026-12-10T07:50:35.625607+02:00",
+    "deadline": "2026-12-27T18:30:00+02:00",
     "status": "active",
     "fact_checked": true,
     "editorial_version": 5
