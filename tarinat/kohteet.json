@@ -160,7 +160,7 @@
     },
     "published": "2026-12-05T14:07:11.440208+02:00",
     "deadline": "2026-12-10T18:30:00+02:00",
-    "status": "unknown",
+    "status": "ended",
     "fact_checked": true,
     "editorial_version": 5
   },
@@ -373,6 +373,38 @@
     },
     "published": "2026-12-10T07:50:35.625607+02:00",
     "deadline": "2026-12-27T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
+  },
+  "43518": {
+    "id": "43518",
+    "title": "Kaakkurilammen haudan paikka jäi arvoitukseksi",
+    "auction_title": "Onkamo * rajavyöhyke * puolenhehtaarin metsämääräala * Osuudet yhteisiin * Korpien kuisketta",
+    "url": "https://huutomylly.fi/huutokaupat/onkamo-rajavyohyke-puolenhehtaarin-metsamaaraala-osuudet-yhteisiin-korpien-kuisketta-43518",
+    "body": "Sallan Onkamon kylässä tehtiin vuonna 1898 löytö, jonka tarkka paikka jäi epäselväksi. Kaakkurilammen seudulta löydettiin saamelaishautaus, jonka tutkijat ajoittavat 1500- ja 1600-lukujen vaihteeseen. Pääkallon luiden lisäksi löytöihin kuului yhdeksän pronssisormusta, veitsi, keihäänkärki ja kaksi poronsarvesta tehtyä esinettä. Löytöjen luettelo on tarkka, mutta haudan sijainnista ei ole vastaavaa varmuutta. Vuoden 2020 maastotarkastuksessa hautapaikkana pidetyltä kohteelta ei löytynyt selviä merkkejä kiinteästä muinaisjäännöksestä. Tarkastus ei siis vahvistanut, että hauta oli juuri siinä kohdassa.",
+    "sources": {
+      "https://www.kyppi.fi/palveluikkuna/mjreki/read/asp/r_kohde_det.aspx?KOHDE_ID=732010053": "Kulttuuriympäristön palveluikkuna",
+      "https://helda.helsinki.fi/server/api/core/bitstreams/55438336-c55c-4672-95e2-01625a257947/content?utm_source=openai#page=36": "# Kuolajärven saamelaisten jäljillä"
+    },
+    "published": "2026-12-11T00:57:39.827027+02:00",
+    "deadline": "2026-12-29T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
+  },
+  "43521": {
+    "id": "43521",
+    "title": "Kalmistoksi kerrottu mäki Nuvvuksessa",
+    "auction_title": "Nuvvus *Nuvvoskáidi-Ruvžavárri välistä pala kairaa *optio yhteismetsään* yhteisosuudet *Nuvvos Sápmi",
+    "url": "https://huutomylly.fi/huutokaupat/nuvvus-nuvvoskaidi-ruvzavarri-valista-pala-kairaa-optio-yhteismetsaan-yhteisosuudet-nuvvos-sapmi-43521",
+    "body": "Tenojokilaaksossa, Utsjoen Nuvvuksessa, rukoushuoneen vieressä kohoaa kivinen mäki. Sen rinteillä kasvaa tunturikoivikkoa, mutta laki on puuton. Museoviraston muinaisjäännösrekisterin kuvauksessa etelärinteestä erottuu kuopanteita ja kiveyksiä. Mäen pohjoispuolella puolestaan virtaa puro, jonka nimeksi Utsjoen kaavaselostus merkitsee Ruumispuron.\n\nPaikallisen perimätiedon mukaan mäki on kalmisto. Museoviraston kohdekuvaus jättää kuitenkin avoimeksi, onko mäki ollut hautapaikka, eikä kohteelle ole määritetty tarkempaa ajoitusta. Ruumispuron nimi sopii yhteen perimätiedon kanssa, mutta ei vahvista tulkintaa.",
+    "sources": {
+      "https://www.kyppi.fi/palveluikkuna/mjreki/read/asp/r_kohde_det.aspx?KOHDE_ID=890010050&utm_source=openai": "Kulttuuriympäristön palveluikkuna",
+      "https://www.utsjoki.fi/wp-content/uploads/2019/07/kaavaselostuskarigasehdotus26092006jakelu.pdf?utm_source=openai#page=49": "Microsoft Word - Kaavaselostus_Karigas_ehdotus26092006_jakelu.doc"
+    },
+    "published": "2026-12-11T00:58:35.044520+02:00",
+    "deadline": "2026-12-30T18:30:00+02:00",
     "status": "active",
     "fact_checked": true,
     "editorial_version": 5
