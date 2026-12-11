@@ -408,5 +408,22 @@
     "status": "active",
     "fact_checked": true,
     "editorial_version": 5
+  },
+  "43441": {
+    "id": "43441",
+    "title": "Konttajärvi säästyi Lapin sodan poltoilta",
+    "auction_title": "Tienvarrelta määräala * osuudet yhteisiin * vaunuparkki, touhutontti, tukikohta * Konttajärvi",
+    "url": "https://huutomylly.fi/huutokaupat/tienvarrelta-maaraala-osuudet-yhteisiin-vaunuparkki-touhutontti-tukikohta-konttajarvi-43441",
+    "body": "Pellon kunnan historiikissa Konttajärvi erottuu muista kylistä: se oli kunnan ainoa kylä, joka säästyi vetäytyvän Saksan armeijan poltoilta Lapin sodassa. Muualla Pellossa tulelta säästyi yksittäisiä rakennuksia.\n\nKonttajärven vanhin rakennuskanta on pääosin 1800-luvun lopulta ja 1900-luvun alkupuolelta. Kylän keskus sijaitsee järven pohjoisrannalla, mutta kylän rakenne ei rajoitu pohjoisrantaan. Viljelysten keskellä sijaitsevat perinteiset pihapiirit muodostavat nauhan, joka kiertää järven rantaa.",
+    "sources": {
+      "https://www.finna.fi/Record/lapinkirjasto.485788?lng=fi&utm_source=openai": "Konttajärven kyläkirja : kolme vuosisataa maan, metsän ja hengen viljelyä | Lapin kirjasto | Finna.fi",
+      "https://www.pello.fi/kunta-ja-hallinto/pellon-historiaa.html?utm_source=openai": "Pellon historiaa - Pellon kunta",
+      "https://asiakas.kotisivukone.com/files/kylayhdistys.kotisivukone.com/lansi-lapin_maakuntakaava_2011142-8-5851.pdf?utm_source=openai#page=172": "Microsoft Word - LÄNSI_LAPPI_selostus_15.8.2011"
+    },
+    "published": "2026-12-11T14:06:34.959793+02:00",
+    "deadline": "2026-12-27T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
   }
 }
