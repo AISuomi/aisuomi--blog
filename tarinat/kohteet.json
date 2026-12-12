@@ -127,7 +127,7 @@
     },
     "published": "2026-12-05T04:32:59.827705+02:00",
     "deadline": "2026-12-13T18:30:00+02:00",
-    "status": "active",
+    "status": "unknown",
     "fact_checked": true,
     "editorial_version": 5
   },
@@ -177,7 +177,7 @@
     },
     "published": "2026-12-06T04:25:21.123395+02:00",
     "deadline": "2026-12-13T18:30:00+02:00",
-    "status": "active",
+    "status": "unknown",
     "fact_checked": true,
     "editorial_version": 5
   },
@@ -194,7 +194,7 @@
     },
     "published": "2026-12-06T04:26:12.077214+02:00",
     "deadline": "2026-12-13T18:30:00+02:00",
-    "status": "active",
+    "status": "unknown",
     "fact_checked": true,
     "editorial_version": 5
   },
@@ -470,6 +470,53 @@
     },
     "published": "2026-12-12T07:57:36.313775+02:00",
     "deadline": "2027-01-01T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
+  },
+  "43637": {
+    "id": "43637",
+    "title": "Piesjoen hietikko vaihtuu noidanlukkojen kedoksi",
+    "auction_title": "Biesjohka Piesjoki * pala kairaa * yhteisosuudet * Biesjohskáidi Gáregasnjárga Karigasniemi",
+    "url": "https://huutomylly.fi/huutokaupat/biesjohka-piesjoki-pala-kairaa-yhteisosuudet-biesjohskaidi-garegasnjarga-karigasniemi-43637",
+    "body": "Karigasniemen pohjoispuolella Tenonlaaksossa virtaa Piesjoki, pohjoissaameksi Biesjohka. Joen eteläpuolella laaja rantahietikko vaihettuu kuivaksi niityksi eli kedoksi. Utsjoen kunnan luontoselvityksessä hietikolta on kirjattu tenonajuruoho ja rantavehnä. Tenonajuruoho on Tenon ja sen sivuvesien hiekkarannoille tyypillinen kasvi.\n\nKatajaisilta rantakedoilta luontoselvityksessä löytyi puolestaan kolme noidanlukkolajia: pohjannoidanlukko, ketonoidanlukko ja suikeanoidanlukko. Kasvihavainnot kuvaavat saman rannan kahta erilaista ympäristöä: hietikkoa ja kuivaa niittyä.",
+    "sources": {
+      "https://www.doria.fi/bitstream/10024/176966/5/Raportteja_10_2020.pdf?utm_source=openai#page=49": "REPORTS  10 | 2020",
+      "https://www.utsjoki.fi/wp-content/uploads/2019/07/kaavaselostuskarigasehdotus26092006jakelu.pdf": "Microsoft Word - Kaavaselostus_Karigas_ehdotus26092006_jakelu.doc"
+    },
+    "published": "2026-12-13T00:21:04.813078+02:00",
+    "deadline": "2027-01-03T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
+  },
+  "43574": {
+    "id": "43574",
+    "title": "Kapea harju mutkittelee Harjujärvien välissä",
+    "auction_title": "Ïso Harjujärvi rannalta pala metsäharjua * Kangosjärvi * osuudet yhteisiin * tie/polku perille",
+    "url": "https://huutomylly.fi/huutokaupat/iso-harjujarvi-rannalta-pala-metsaharjua-kangosjarvi-osuudet-yhteisiin-tiepolku-perille-43574",
+    "body": "Muoniossa, Kangosjärven lounaispuolella, Ison ja Pienen Harjujärven välissä kulkee kapea ja jyrkkärinteinen harjuselänne. Se mutkittelee pohjoiseen ja luoteeseen, mutta eteläosassaan selänne levenee. Siellä kapean selänteen rinnalle tulee toisenlaisia maastonmuotoja: matalia harjanteita, kumpuja ja pieniä suppia.\n\nHarjualueen kaakkoisosassa on puolestaan harjudelta. Lapin ELY-keskuksen harjuinventoinnin mukaan deltan kerrostuma on verrattain ohut ja lepää kallio- ja moreenikohouman päällä. Järvien välinen selänne on siis vain yksi osa Harjujärvien vaihtelevaa harjumuodostumaa.",
+    "sources": {
+      "https://www.doria.fi/bitstream/handle/10024/193748/Raportteja_52_2025.pdf?sequence=5&utm_source=openai#page=38": "Muonion arvokkaat harjualueet"
+    },
+    "published": "2026-12-13T00:21:37.915887+02:00",
+    "deadline": "2027-01-03T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
+  },
+  "43619": {
+    "id": "43619",
+    "title": "Lompolon kultareitillä veneet vedettiin kuivalle maalle",
+    "auction_title": "Poikaparkavaara * puolenhehtaarin metsämaa * osuudet yhteisiin * Lompolo * piilopaikka touhutontti",
+    "url": "https://huutomylly.fi/huutokaupat/poikaparkavaara-puolenhehtaarin-metsamaa-osuudet-yhteisiin-lompolo-piilopaikka-touhutontti-43619",
+    "body": "Kittilän Lompolon kylän kautta kulki 1800-luvun kultaryntäyksen vesireitti Ivalojoen kultamaille. Poikaparkavaara sijaitsee kylän lähistöllä. Lompolon kylähistorian mukaan kullanetsijät nousivat Rovaniemeltä veneillä Ounasjokea ja jatkoivat Syvätepastojokea kohti vedenjakajaa.\n\nVedenjakajalla matka ei taittunut soutaen: veneet vedettiin kuivaa maata pitkin Korsalompoloon ja Korsajärvelle. Reitti jatkui vesitse Korsaojaa pitkin Ivalojoelle. Vesireitti vei siis kultamaille, vaikka sen varrella veneet oli nostettava vedestä.",
+    "sources": {
+      "https://kittila.fi/sites/default/files/2022-03/Lompolon%20kyl%C3%A4kyltti.pdf#page=1": "lompolo_versio6R.eps",
+      "https://www.luontoon.fi/fi/artikkelit/kaunis-kultamaa-historiaa-ivalojoelta": "Kaunis kultamaa - historiaa Ivalojoelta - Luontoon"
+    },
+    "published": "2026-12-13T00:22:19.232942+02:00",
+    "deadline": "2027-01-05T18:30:00+02:00",
     "status": "active",
     "fact_checked": true,
     "editorial_version": 5
