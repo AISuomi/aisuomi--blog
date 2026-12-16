@@ -209,7 +209,7 @@
     },
     "published": "2026-12-06T04:26:59.124414+02:00",
     "deadline": "2026-12-15T18:30:00+02:00",
-    "status": "unknown",
+    "status": "ended",
     "fact_checked": true,
     "editorial_version": 5
   },
@@ -226,7 +226,7 @@
     },
     "published": "2026-12-07T04:38:26.842422+02:00",
     "deadline": "2026-12-16T18:30:00+02:00",
-    "status": "active",
+    "status": "unknown",
     "fact_checked": true,
     "editorial_version": 5
   },
@@ -548,6 +548,38 @@
     },
     "published": "2026-12-14T04:00:45.468628+02:00",
     "deadline": "2027-01-10T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
+  },
+  "43623": {
+    "id": "43623",
+    "title": "Suvannon hirsirakennukset säästyivät Lapin sodan tuhoilta",
+    "auction_title": "Pelekosenniemi, ala melekosen pieni * puolenhehtaarin määräala metsämaata",
+    "url": "https://huutomylly.fi/huutokaupat/pelekosenniemi-ala-melekosen-pieni-puolenhehtaarin-maaraala-metsamaata-43623",
+    "body": "Vuoden 1767 maakirjaan Pelkosenniemen Suvanto merkittiin asuttuna kylänä nimellä Hietasuvanto. Maakirja kertoo kylän asutuksesta, mutta Suvannon hirsirakennukset kertovat kylän historiasta toisenlaista tarinaa. Museoviraston inventoinnin mukaan suuri osa kylän vanhasta rakennuskannasta on peräisin 1800-luvun loppupuolelta ja 1900-luvun alusta. Rakennuskannan säilymisen kannalta vuosi 1944 oli merkittävä: Suvannon rakennukset säästyivät Lapin sodan tuhoilta. Kylän historiaa voi siten lukea sekä maakirjan merkinnästä että säilyneistä hirsirakennuksista.",
+    "sources": {
+      "https://pelkosenniemi.fi/vapaa-aika-ja-kulttuuri/kulttuuri/pelkosenniemen-tarina/?utm_source=openai": "Pelkosenniemen tarina - Pelkosenniemi",
+      "https://www.kulturmiljo.fi/read/asp/rsv_kohde_det.aspx?KOHDE_ID=2145": "RKY  ι  Objekt"
+    },
+    "published": "2026-12-16T09:01:12.923724+02:00",
+    "deadline": "2027-01-06T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
+  },
+  "43636": {
+    "id": "43636",
+    "title": "Kallossa harju erottaa järvet, oja yhdistää ne",
+    "auction_title": "Pala Kalloa * n.5000m2 määräala Lapinmaata * osuudet yhteisiin alueisiin",
+    "url": "https://huutomylly.fi/huutokaupat/pala-kalloa-n5000m2-maaraala-lapinmaata-osuudet-yhteisiin-alueisiin-43636",
+    "body": "Kittilän kunnan kyläkuvaus nimeää Kallon kylän järviksi Kallojärven ja Syväjärven. Niiden väliin jää jyrkkärinteinen Kinnastievan–Syväjärven harju, joka muodostaa järvien välisen kannaksen. Harjuselänne ei kuitenkaan jatku yhtenäisenä: sen keskellä on katkos, jonka kautta oja virtaa Syväjärvestä Kallojärveen. Harjun muodot eivät rajoitu jyrkkiin rinteisiin. Lapin ELY-keskuksen vuonna 2025 julkaisemassa raportissa *Kittilän arvokkaat harjualueet* kuvataan selänteen molemmin puolin suppia, kumpuja ja sivuharjanteita.",
+    "sources": {
+      "https://kittila.fi/kunta-ja-paatoksenteko/tietoa-kittilasta/kylat/kallo?utm_source=openai": "Kallo | Kittilä",
+      "https://www.doria.fi/bitstream/10024/193746/5/Raportteja_50_2025.pdf?utm_source=openai#page=32": "RAPORTTEJA 50/2025"
+    },
+    "published": "2026-12-16T09:02:56.160034+02:00",
+    "deadline": "2027-01-12T18:30:00+02:00",
     "status": "active",
     "fact_checked": true,
     "editorial_version": 5
