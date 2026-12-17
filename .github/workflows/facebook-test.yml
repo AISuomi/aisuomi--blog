@@ -1,0 +1,51 @@
+name: Facebook-yhteyden testaus
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Testaa Facebook-yhteys
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+        run: |
+          python - <<'PY'
+          import os
+          import json
+          import urllib.request
+          import urllib.error
+
+          page_id = os.environ["FB_PAGE_ID"].strip()
+          token = os.environ["FB_PAGE_ACCESS_TOKEN"].strip()
+
+          if not page_id or not token:
+              raise SystemExit("Facebook-tunnus puuttuu.")
+
+          request = urllib.request.Request(
+              "https://graph.facebook.com/v26.0/me?fields=id,name",
+              headers={"Authorization": "Bearer " + token}
+          )
+
+          try:
+              with urllib.request.urlopen(request, timeout=30) as response:
+                  data = json.load(response)
+
+              if str(data.get("id")) != page_id:
+                  raise SystemExit("Avain ei vastaa Facebook-sivua.")
+
+              print("Facebook-yhteys toimii!")
+              print("Sivu:", data.get("name"))
+
+          except urllib.error.HTTPError as error:
+              data = json.loads(error.read())
+              info = data.get("error", {})
+              print("Facebook-virhe:", info.get("code"))
+              print("Virheen alikoodi:", info.get("error_subcode"))
+              raise SystemExit(1)
+          PY
