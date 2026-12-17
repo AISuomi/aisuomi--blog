@@ -598,5 +598,22 @@
     "status": "active",
     "fact_checked": true,
     "editorial_version": 5
+  },
+  "43588": {
+    "id": "43588",
+    "title": "Taatsin seita ja hauen luu",
+    "auction_title": "Pokka Bohkká pieni määräala Taatsintien varrelta * Kitinen virtaa n.750m rajalta *osuudet yhteisiin",
+    "url": "https://huutomylly.fi/huutokaupat/pokka-bohkka-pieni-maaraala-taatsintien-varrelta-kitinen-virtaa-n750m-rajalta-osuudet-yhteisiin-43588",
+    "body": "Kittilän pohjoisosassa sijaitsevan Pokan kylän nimi on pohjoissaameksi Bohkká. Taatsin seita on luonnon muovaama kivipatsas, joka kapenee ylöspäin kuin portaat. Kun Oulun yliopisto teki patsaan ympärillä kaivauksia vuonna 2008, maasta löytyi peuran, lintujen ja kalojen luita. Yksi kalanluista tunnistettiin hauen luuksi. Sen radiohiiliajoitus antoi kalibroiduksi aikaväliksi 1040–1209 jaa. Ajoitus kertoo hauen luun iästä, ei siitä, milloin kivipatsas sai muotonsa.",
+    "sources": {
+      "https://kittila.fi/kunta-ja-paatoksenteko/tietoa-kittilasta/kylat/pokka?utm_source=openai": "Pokka | Kittilä",
+      "https://www.kyppi.fi/palveluikkuna/VARKL/asp/v_kohde_det.aspx?KOHDE_ID=261010041&utm_source=openai": "VARK-alueet",
+      "https://oulurepo.oulu.fi/bitstream/handle/10024/28936/nbnfi-fe202101081368.pdf?sequence=1#page=4": "Journal of Archaeological Science: Reports 35 (2021) 102691"
+    },
+    "published": "2026-12-17T08:00:46.670769+02:00",
+    "deadline": "2027-01-10T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
   }
 }
