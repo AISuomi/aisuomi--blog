@@ -243,7 +243,7 @@
     },
     "published": "2026-12-07T04:39:24.661000+02:00",
     "deadline": "2026-12-17T18:30:00+02:00",
-    "status": "active",
+    "status": "unknown",
     "fact_checked": true,
     "editorial_version": 5
   },
@@ -580,6 +580,21 @@
     },
     "published": "2026-12-16T09:02:56.160034+02:00",
     "deadline": "2027-01-12T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
+  },
+  "43654": {
+    "id": "43654",
+    "title": "Lompolon kautta kulki vesireitti Ivalon kultamaille",
+    "auction_title": "Poikaparkavaara * n.5500m2 määräala metsämaata * osuudet yhteisiin * Lompolo * Pala Lappia",
+    "url": "https://huutomylly.fi/huutokaupat/poikaparkavaara-n5500m2-maaraala-metsamaata-osuudet-yhteisiin-lompolo-pala-lappia-43654",
+    "body": "Kittilän Lompolossa vesi näkyy jo kylän nimessä. Kylä on saanut nimensä Lompolojärvestä, jonka rannalla se sijaitsee. Kittilän kunnan kyläopaste selittää nimen taustalla olevan murresanan: lompolo on pieni järvi, jonka läpi virtaa joki.\n\nKyläopaste ja Pulju–Lompolon kylähistoria kertovat myös vesireitistä, joka kulki Lompolon kautta Ivalon kultamaille 1800-luvun kultaryntäyksen aikaan. Vesireitti yhdisti kylän kultaryntäyksen reitteihin. Maantien Lompolon kylä sai vuonna 1959.",
+    "sources": {
+      "https://kittila.fi/sites/default/files/2022-03/Lompolon%20kyl%C3%A4kyltti.pdf?utm_source=openai#page=1": "lompolo_versio6R.eps"
+    },
+    "published": "2026-12-17T02:14:25.089745+02:00",
+    "deadline": "2027-01-13T18:30:00+02:00",
     "status": "active",
     "fact_checked": true,
     "editorial_version": 5
