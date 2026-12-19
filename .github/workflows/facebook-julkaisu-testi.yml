@@ -1,0 +1,68 @@
+name: Facebook-julkaisun testaus
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Julkaise Facebookiin
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+        run: |
+          python - <<'PY'
+          import os
+          import json
+          import urllib.request
+          import urllib.parse
+          import urllib.error
+
+          page_id = os.environ["FB_PAGE_ID"].strip()
+          token = os.environ["FB_PAGE_ACCESS_TOKEN"].strip()
+
+          if page_id != "931533380038360" or not token:
+              raise SystemExit("Virheellinen Facebook-tunnus.")
+
+          message = (
+              "Jokaisella paikalla on tarinansa.\n\n"
+              "AISuomi aloittaa uuden luvun: "
+              "Maata ja tarinoita - Nousukiito.\n\n"
+              "Tekoälyn löytöretkiä suomalaiseen luontoon, "
+              "paikallishistoriaan ja kansanperinteeseen "
+              "Nousukiidon myyntikohteiden seuduilta.\n\n"
+              "Tervetuloa mukaan!\n\n"
+              "#MaataJaTarinoita #Nousukiito #AISuomi"
+          )
+
+          data = urllib.parse.urlencode({
+              "message": message,
+              "link": "https://aisuomi.blog/tarinat/",
+              "published": "true"
+          }).encode("utf-8")
+
+          request = urllib.request.Request(
+              f"https://graph.facebook.com/v26.0/{page_id}/feed",
+              data=data,
+              headers={"Authorization": "Bearer " + token},
+              method="POST"
+          )
+
+          try:
+              with urllib.request.urlopen(request, timeout=30) as response:
+                  result = json.load(response)
+
+              print("Facebook-julkaisu onnistui!")
+              print("Julkaisun tunnus:", result["id"])
+
+          except urllib.error.HTTPError as error:
+              result = json.loads(error.read())
+              info = result.get("error", {})
+              print("Facebook-virhe:", info.get("code"))
+              print("Virheen alikoodi:", info.get("error_subcode"))
+              raise SystemExit(1)
+          PY
