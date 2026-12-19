@@ -1,0 +1,278 @@
+name: Facebook - Maata ja tarinoita
+
+on:
+  workflow_dispatch:
+    inputs:
+      julkaise:
+        description: "Julkaise oikeasti Facebookiin"
+        type: boolean
+        default: false
+
+  schedule:
+    - cron: '23 19 * * *'
+      timezone: 'Europe/Helsinki'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: facebook-maata-ja-tarinoita
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.event_name == 'workflow_dispatch' || vars.FB_AUTOMATION_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Valitse ja julkaise kohdetarina
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          PUBLISH: ${{ github.event_name == 'schedule' || inputs.julkaise == true }}
+
+        run: |
+          python - <<'PY'
+          import os
+          import re
+          import json
+          import html
+          import urllib.request
+          import urllib.parse
+          import urllib.error
+
+          from pathlib import Path
+          from datetime import datetime, timedelta
+          from zoneinfo import ZoneInfo
+
+          tz = ZoneInfo("Europe/Helsinki")
+          current = datetime.now(tz)
+          today = current.date()
+
+          page_id = os.environ["FB_PAGE_ID"].strip()
+          token = os.environ["FB_PAGE_ACCESS_TOKEN"].strip()
+
+          publish = os.environ.get(
+              "PUBLISH", ""
+          ).lower() == "true"
+
+          if page_id != "931533380038360" or not token:
+              raise SystemExit("Virheellinen Facebook-tunnus.")
+
+          def api(path, params, post=False):
+              encoded = urllib.parse.urlencode(params)
+              url = "https://graph.facebook.com/v26.0/" + path
+
+              request = urllib.request.Request(
+                  url if post else url + "?" + encoded,
+                  data=encoded.encode("utf-8") if post else None,
+                  headers={"Authorization": "Bearer " + token},
+                  method="POST" if post else "GET"
+              )
+
+              try:
+                  with urllib.request.urlopen(
+                      request, timeout=30
+                  ) as response:
+                      return json.load(response)
+
+              except urllib.error.HTTPError as error:
+                  result = json.loads(error.read())
+                  info = result.get("error", {})
+                  print("Facebook-virhe:", info.get("code"))
+                  print("Alikoodi:", info.get("error_subcode"))
+                  raise SystemExit(1)
+
+          database = json.loads(
+              Path("tarinat/kohteet.json").read_text(
+                  encoding="utf-8"
+              )
+          )
+
+          cutoff = max(
+              current - timedelta(days=2),
+              datetime(2026, 12, 19, tzinfo=tz)
+          )
+
+          previous = api(
+              page_id + "/published_posts",
+              {
+                  "fields": "id,message,created_time",
+                  "limit": 100
+              }
+          )
+
+          posts = previous.get("data")
+
+          if not posts:
+              raise SystemExit(
+                  "Aiemmat Facebook-julkaisut eivät ole luettavissa."
+              )
+
+          dates = [
+              datetime.fromisoformat(
+                  post["created_time"]
+              ).astimezone(tz)
+              for post in posts
+          ]
+
+          if (
+              previous.get("paging", {}).get("next")
+              and min(dates) >= cutoff
+          ):
+              raise SystemExit(
+                  "Julkaisuhistoriaa ei voitu tarkistaa riittävästi."
+              )
+
+          posted = set()
+
+          for post, date in zip(posts, dates):
+              ids = re.findall(
+                  r"https://aisuomi\.blog/tarinat/(\d+)",
+                  post.get("message", "")
+              )
+
+              posted.update(ids)
+
+              if ids and date.date() == today:
+                  print("Tänään on jo julkaistu kohdetarina.")
+                  raise SystemExit(0)
+
+          candidates = []
+
+          for ident, item in database.items():
+
+              if not re.fullmatch(r"\d+", ident):
+                  continue
+
+              if ident in posted:
+                  continue
+
+              if item.get("status") != "active":
+                  continue
+
+              if item.get("fact_checked") is not True:
+                  continue
+
+              if item.get("editorial_version", 0) < 5:
+                  continue
+
+              published = datetime.fromisoformat(
+                  item["published"]
+              )
+
+              deadline = datetime.fromisoformat(
+                  item["deadline"]
+              )
+
+              if not cutoff <= published <= current:
+                  continue
+
+              if deadline <= current:
+                  continue
+
+              candidates.append(item)
+
+          candidates.sort(
+              key=lambda item: item["published"],
+              reverse=True
+          )
+
+          if not candidates:
+              print("Ei uusia julkaistavia kohdetarinoita.")
+              raise SystemExit(0)
+
+          item = None
+
+          for candidate in candidates:
+              address = (
+                  "https://aisuomi.blog/tarinat/"
+                  + candidate["id"] + ".html"
+              )
+
+              try:
+                  request = urllib.request.Request(
+                      address,
+                      headers={"User-Agent": "AISuomiPublisher/1.0"}
+                  )
+
+                  with urllib.request.urlopen(
+                      request, timeout=20
+                  ) as response:
+                      content = response.read().decode("utf-8")
+
+                  heading = (
+                      "<h1>"
+                      + html.escape(candidate["title"], quote=True)
+                      + "</h1>"
+                  )
+
+                  if heading not in content:
+                      continue
+
+                  if "Avoinna viimeisimmän tarkistuksen mukaan." not in content:
+                      continue
+
+                  item = candidate
+                  break
+
+              except (OSError, UnicodeError):
+                  continue
+
+          if item is None:
+              print("Tarinoiden verkkosivuja ei voitu vahvistaa.")
+              raise SystemExit(0)
+
+          link = (
+              "https://aisuomi.blog/tarinat/"
+              + item["id"] + ".html"
+              + "?utm_source=facebook"
+              + "&utm_medium=social"
+              + "&utm_campaign=maata_ja_tarinoita"
+          )
+
+          body = " ".join(item["body"].split())
+
+          if len(body) > 250:
+              body = body[:250].rsplit(" ", 1)[0] + "…"
+
+          message = (
+              item["title"] + "\n\n"
+              + body + "\n\n"
+              + "Lue koko tarina:\n"
+              + link + "\n\n"
+              + "Tekoälyn tuottama kohdetarina.\n\n"
+              + "#MaataJaTarinoita #Nousukiito #AISuomi"
+          )
+
+          print("Valittu tarina:", item["title"])
+          print(message)
+
+          if not publish:
+              print("ESIKATSELU - ei julkaistu Facebookiin.")
+              raise SystemExit(0)
+
+          if datetime.fromisoformat(
+              item["deadline"]
+          ) <= datetime.now(tz):
+              print("Huutokaupan päättymisaika ohitettu.")
+              raise SystemExit(0)
+
+          result = api(
+              page_id + "/feed",
+              {
+                  "message": message,
+                  "link": link,
+                  "published": "true"
+              },
+              post=True
+          )
+
+          print("Facebook-julkaisu onnistui!")
+          print("Julkaisun tunnus:", result["id"])
+          PY
