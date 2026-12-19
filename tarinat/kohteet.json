@@ -680,5 +680,37 @@
     "status": "active",
     "fact_checked": true,
     "editorial_version": 5
+  },
+  "43837": {
+    "id": "43837",
+    "title": "Sadat tavit pysähtyvät Myllymaan tulvapelloille",
+    "auction_title": "Myllymaa Kurtakko *ravirata tuolla jo pilikistää* taukopaikka, vaunuparkki, touhutontti pelipaikalta",
+    "url": "https://huutomylly.fi/huutokaupat/myllymaa-kurtakko-ravirata-tuolla-jo-pilikistaa-taukopaikka-vaunuparkki-touhutontti-pelipaikalta-43837",
+    "body": "Kolarin Kurtakon kylän seudulla kevätmuuton mittakaava näkyy lintulaskennoissa: Myllymaassa on kirjattu jopa 700 tavin ja 400 tukkasotkan kerääntymiä. Tulvapellot ja pieni lampi muodostavat 23 hehtaarin lintualueen, jonka Lapin lintutieteellinen yhdistys on luokitellut maakunnallisesti merkittäväksi vesilintujen ja kahlaajien levähdyspaikaksi kevätmuutolla. Myllymaa ei kuitenkaan ole linnuille pelkkä pysähdyspaikka. Alueella myös pesii lintuja: pesimälinnustoon kuuluvat muun muassa mustakurkku-uikku, kuovi ja liro.",
+    "sources": {
+      "https://storage.googleapis.com/tiedostot-birdlife-fi/alueet/maali/lly-maaliraportti.pdf?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=371242900387-compute%40developer.gserviceaccount.com%2F20261101%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261101T230947Z&X-Goog-Expires=900&X-Goog-Signature=e12b0e210b99432cad6ab23b3173c57035abbfc2afa7fbcf24f83ba84803206ddb84f312bace042a910a89d5b8778ade7f1ed4502ae0b7dd7cd01ecba52b9d6693e4047cc4f23189c641ca6d8ebbb2684f042b663e37edc229d185cec644bacac44173d5134e30d67acb5a199a6c555bb23198efe86d1022c2e85dc8f7cb288cc8d2fed5460ad4d4d811533463ec057097fcf155d6e4d1a48c2b76b94b7f53968a4483ddc3c5669f0db3b53b82261f84a0949bbfc7d2488bb2b058759c55a4876fa454987319c87b1476276788ae50a6189697019a8b46629190c49246bd3cb45744e18aae6b45f99ac335cca574e361f68f3cbdbc76058243081e29d638cd59&X-Goog-SignedHeaders=host&response-content-disposition=inline%3B+filename%3D%22lly-maaliraportti.pdf%22&utm_source=openai#page=13": "LAPIN MAAKUNNALLISESTI TÄRKEÄT LINTUALUEET",
+      "https://lauda.ulapland.fi/server/api/core/bitstreams/907a48c2-d78c-46ef-a3a7-e238c0e80839/content?utm_source=openai#page=15": "## Lapin tärkeät lintualueet — sivut 26–27"
+    },
+    "published": "2026-12-19T02:36:49.410935+02:00",
+    "deadline": "2027-01-19T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
+  },
+  "43785": {
+    "id": "43785",
+    "title": "Kittilän puukirkko säästyi Lapin sodan tuhoilta",
+    "auction_title": "Vanhapalo *n.5000m2 Lapin maata * Levi 20km lentoasema 10km * osuudet yhteisiin *määräala metsämaata",
+    "url": "https://huutomylly.fi/huutokaupat/vanhapalo-n5000m2-lapin-maata-levi-20km-lentoasema-10km-osuudet-yhteisiin-maaraala-metsamaata-43785",
+    "body": "Vuonna 1944 suurin osa Kittilän kirkonkylän rakennuksista tuhoutui Lapin sodassa. Puukirkko säästyi. Se ei kuitenkaan ollut enää samanmuotoinen kuin valmistuessaan vuonna 1831. Vuosina 1829–1831 pääosin Carl Ludvig Engelin suunnitelmien mukaan rakennettu kirkko oli alun perin suorakaiteen muotoinen. Vuosina 1886–1887 siihen lisättiin poikkivarret. Lapin sodan tuhoilta säästyneessä kirkossa näkyy siten kaksi vaihetta kirkonkylän 1800-luvun rakennushistoriasta: Engelin suunnitelmiin pohjautuva puukirkko ja siihen lisätyt poikkivarret.",
+    "sources": {
+      "https://www.lapinliitto.fi/wp-content/uploads/2020/11/Tunturi-Lapin-maakuntakaavaselostus-lainvoimainen.pdf?utm_source=openai#page=188": "selostus,yhdistelmä,VAL251109",
+      "https://www.kittilanseurakunta.fi/kirkko-ja-tilat/kirkko": "Kirkko - Kittilän seurakunta"
+    },
+    "published": "2026-12-19T02:37:37.379168+02:00",
+    "deadline": "2027-01-20T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
   }
 }
