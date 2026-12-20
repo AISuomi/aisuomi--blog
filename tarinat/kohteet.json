@@ -729,5 +729,37 @@
     "status": "active",
     "fact_checked": true,
     "editorial_version": 5
+  },
+  "43750": {
+    "id": "43750",
+    "title": "Sulamisvesi hioi Kalliovaaraan Juomapadan",
+    "auction_title": "Hirvasvaara * määräala metsämaata Lapista * tie perille * Yhteisosuudet * vaunuparkki puuhapalsta",
+    "url": "https://huutomylly.fi/huutokaupat/hirvasvaara-maaraala-metsamaata-lapista-tie-perille-yhteisosuudet-vaunuparkki-puuhapalsta-43750",
+    "body": "Oulankajoen varrella, Aholanvaaran kylän tuntumassa Etelä-Sallassa, kalliossa on neljä hiidenkirnua. Suurin niistä on soikea Juomapata, jonka halkaisija on 15,5 metriä. Samassa maastossa on kolme pienempää kirnua. Kuopat syntyivät jääkauden loppuvaiheessa, kun jäätikön sulamisvesi pani kivet pyörimään. Pyöriessään kivet hioivat kalliota ja kovertivat siihen kuoppia. Sama liike, joka kulutti kalliota, hioi myös kuoppien reunat sileiksi. Juomapadassa tämän työn jälki on yli 15 metrin levyinen.",
+    "sources": {
+      "https://www.visitsalla.fi/Tekeminen/geologiset-kohteet/": "Geologiset kohteet | Visit Salla"
+    },
+    "published": "2026-12-20T15:28:16.118113+02:00",
+    "deadline": "2027-01-21T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
+  },
+  "43738": {
+    "id": "43738",
+    "title": "Isokurun kivissä näkyy muinaismeren jälki",
+    "auction_title": "Pyhätunturi n tuntumasta määräala Lapinmaata * puuhapalsta * tukikohta *",
+    "url": "https://huutomylly.fi/huutokaupat/pyhatunturi-n-tuntumasta-maaraala-lapinmaata-puuhapalsta-tukikohta-43738",
+    "body": "Pyhä-Luoston Pyhätunturilla Ukonhatun ja Kultakeron erottaa 220 metriä syvä Isokuru. Ympäristöhallinnon Natura 2000 -aluekuvauksen mukaan se on Pyhätunturin syvin kuru. Sen syvyys kertoo kurun mittakaavasta, mutta kvartsiittilohkareet kertovat toisenlaisen tarinan. Metsähallituksen Luontoon-palvelun mukaan lohkareissa näkyy muinaisen meren aaltojen jättämiä kivettyneitä jälkiä. Kahden tunturilaen väliin jäävässä kurussa meren aallokosta kertoo siis kiven pinta. Isokurun tarinassa kohtaavat tunturimaisema ja kiveen tallentunut muinaismeri.",
+    "sources": {
+      "https://www.epressi.com/tiedotteet/ymparisto-ja-luonto/isokurun-lapi-kulkeva-kesaretkeilyreitti-pyha-luoston-kansallispuistossa-aukeaa-10.9.-kaksi-vuotta-kestaneiden-kunnostustoiden-jalkeen.html": "Isokurun läpi kulkeva kesäretkeilyreitti Pyhä-Luoston kansallispuistossa aukeaa 10.9. kaksi vuotta kestäneiden kunnostustöiden jälkeen - ePressi",
+      "https://www.ymparisto.fi/fi/luonto-vesistot-ja-meri/luonnon-monimuotoisuus/suojelu-ennallistaminen-ja-luonnonhoito/natura-2000-alueet/pyhatunturi?utm_source=openai": "Pyhätunturi",
+      "https://www.luontoon.fi/smn/cuosattuvah/pyha-luoston-kansallispuisto/luandu?utm_source=openai": "Luándu - Pyhä-Luoston kansallispuisto - Luontoon"
+    },
+    "published": "2026-12-20T15:28:48.444877+02:00",
+    "deadline": "2027-01-24T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
   }
 }
