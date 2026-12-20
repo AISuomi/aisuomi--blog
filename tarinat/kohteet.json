@@ -712,5 +712,22 @@
     "status": "active",
     "fact_checked": true,
     "editorial_version": 5
+  },
+  "43870": {
+    "id": "43870",
+    "title": "Vaskojoki vanhoista männiköistä suiston kosteikkoihin",
+    "auction_title": "Laksivaara Laksimuotkevárri Läkseemyeđhivääri * kappale kairaa puhtaan luonnon keskeltä * Anár Sápmi",
+    "url": "https://huutomylly.fi/huutokaupat/laksivaara-laksimuotkevarri-lakseemyedhivaari-kappale-kairaa-puhtaan-luonnon-keskelta-anar-sapmi-43870",
+    "body": "Inarissa Laksivaara sijaitsee Vaskojoen pohjoispuolella, Laksivaaranlammen tuntumassa. Vaskojoki saa alkunsa Lemmenjoen kansallispuistosta, jonka koillisosassa jokilaaksoa luonnehtivat laajat, monisatavuotiset männiköt. Saman joen alaosassa maisemaa määrittävät kosteikot: suisto kuuluu Kettujoki–Vaskojoen Natura-alueeseen, jonka jokirannoilla vallitsevat tulvanevat ja saraluhdat. Joen luonto ei kuitenkaan rajoitu rantaan. Vaskojoen vedestä on löydetty kahta vesikasvia, uposvesitähteä ja merivitaa. Vaskojoen varrelle mahtuu näin sekä vuosisatoja vanhaa mäntymetsää että suiston avointa suomaisemaa.",
+    "sources": {
+      "https://suomenmelontakouluttajat.fi/gallery/data-documents-SMK-Suunnistaminen-vesilla-20140105.pdf": "https://suomenmelontakouluttajat.fi/gallery/data-documents-SMK-Suunnistaminen-vesilla-20140105.pdf",
+      "https://julkaisut.metsa.fi/wp-content/uploads/sites/2/2021/02/c48.pdf#page=21": "# ALUEEN LUONTO JA TÄHÄNASTINEN KÄYTTÖ",
+      "https://www.ymparisto.fi/fi/luonto-vesistot-ja-meri/luonnon-monimuotoisuus/suojelu-ennallistaminen-ja-luonnonhoito/natura-2000-alueet/kettujoki-vaskojoki?utm_source=openai": "KETTUJOKI-VASKOJOKI"
+    },
+    "published": "2026-12-20T03:05:40.290098+02:00",
+    "deadline": "2027-01-21T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
   }
 }
