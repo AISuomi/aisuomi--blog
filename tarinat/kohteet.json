@@ -761,5 +761,22 @@
     "status": "active",
     "fact_checked": true,
     "editorial_version": 5
+  },
+  "43589": {
+    "id": "43589",
+    "title": "Ounasjoen laajimmat tulvaniityt ovat suistosaarilla",
+    "auction_title": "Ounasjoki rannalta pala Lappia laajoin yhteisosuuksin * Puuttuuko passipaikka kala-apaja veneparkki",
+    "url": "https://huutomylly.fi/huutokaupat/ounasjoki-rannalta-pala-lappia-laajoin-yhteisosuuksin-puuttuuko-passipaikka-kala-apaja-veneparkki-43589",
+    "body": "Rovaniemellä Ounasjoki yhtyy Kemijokeen, jonka sivujoista se on suurin. Ounasjoen laajin tulvaniittyalue sijaitsee joen suistosaarilla. Tulvaniitty ei siellä tarkoita vain yhdenlaista niittyä: yleisimpiin kuuluvat suursaratulvaniityt, heinätulvaniityt ja tuoreet suurruohotulvaniityt. Jo niittytyyppien nimet erottavat toisistaan sarat, heinät ja suuret ruohokasvit. Koivusaaressa tulvaluonto ei rajoitu niittyihin. Niiden lisäksi saaressa on tulvametsää, jossa koivu on vallitseva puulaji. Koivu näkyy siis sekä saaren nimessä että sen tulvametsässä.",
+    "sources": {
+      "https://www.vesi.fi/tra_arviointi/tulvariskien-alustava-arviointi-kemijoen-vesistoalueelle/?utm_source=openai": "Tulvariskien alustava arviointi Kemijoen vesistöalueelle | Vesi.fi",
+      "https://www.ymparisto.fi/fi/luonto-vesistot-ja-meri/luonnon-monimuotoisuus/suojelu-ennallistaminen-ja-luonnonhoito/natura-2000-alueet/ounasjoki?utm_source=openai": "OUNASJOKI",
+      "https://www.rovaniemi.fi/loader.aspx?id=979e49e4-4aca-4c5d-aae8-bc5a947c4bbc#page=20": "| DR NRO 0002:2026 | | | --- | --- | --- | --- | --- "
+    },
+    "published": "2026-12-21T00:30:20.805832+02:00",
+    "deadline": "2027-01-24T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
   }
 }
