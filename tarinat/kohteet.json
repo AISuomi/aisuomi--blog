@@ -778,5 +778,38 @@
     "status": "active",
     "fact_checked": true,
     "editorial_version": 5
+  },
+  "43737": {
+    "id": "43737",
+    "title": "Muinaisen meren aallot jäivät Pyhätunturin kiveen",
+    "auction_title": "Pyhätunturi n tuntumasta määräala metsämaata tien varrelta * puuhapalsta * vaunuparkki * tukikohta",
+    "url": "https://huutomylly.fi/huutokaupat/pyhatunturi-n-tuntumasta-maaraala-metsamaata-tien-varrelta-puuhapalsta-vaunuparkki-tukikohta-43737",
+    "body": "Pelkosenniemen ja Kemijärven alueella kohoavan Pyhätunturin kvartsiittilohkareissa on säilynyt muinaisen meren aaltojen jättämiä kuvioita. Niitä on sekä Isokurun että Noitatunturin lohkareissa. Vesi on jättänyt jälkensä myös tunturin muotoon, mutta eri tavalla: jääkausien sulamisvedet kuluttivat tunturiselänteeseen syviä kuruja, jotka erottavat huiput toisistaan. Pyhä–Luoston tunturijonon eteläosassa veden jälkiä voi siis lukea kahdessa mittakaavassa: yksittäisen lohkareen pinnasta ja kokonaisen tunturiselänteen muodosta. Kvartsiitin karuus puolestaan näkyy tunturin kasvillisuudessa.",
+    "sources": {
+      "https://vanha.finto.fi/yso-paikat/fi/page/p94364?utm_source=openai": "Pyhätunturi (Kemijärvi) - yso-paikat - Finto",
+      "https://www.luontoon.fi/smn/cuosattuvah/pyha-luoston-kansallispuisto/luandu?utm_source=openai": "Luándu - Pyhä-Luoston kansallispuisto - Luontoon",
+      "https://www.ymparisto.fi/fi/luonto-vesistot-ja-meri/luonnon-monimuotoisuus/suojelu-ennallistaminen-ja-luonnonhoito/natura-2000-alueet/pyhatunturi?utm_source=openai": "Pyhätunturi"
+    },
+    "published": "2026-12-21T11:04:09.853624+02:00",
+    "deadline": "2027-01-24T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
+  },
+  "43755": {
+    "id": "43755",
+    "title": "Kyläkoulu kahden järven välissä",
+    "auction_title": "Hirvasvaara - Paloperä * n.21000m2 määräala metsämaata Lapista * Yhteisosuudet *",
+    "url": "https://huutomylly.fi/huutokaupat/hirvasvaara-palopera-n21000m2-maaraala-metsamaata-lapista-yhteisosuudet-43755",
+    "body": "Sallan Paloperässä jälleenrakennusajan kyläkoulu rakennettiin Hoikkajärven ja Isojärven väliselle kannakselle. Rakennusmestari Väinö Karppisen suunnittelema koulu valmistui vuonna 1949. Hirsirunkoisen rakennuksen pohjapiirros on L:n muotoinen, ja ikkunoissa on kahdenlaista ruutujakoa: osassa ikkunoista on kuusi ruutua, osassa kaksitoista. Lapin kulttuuriympäristöinventointi kirjaa koulun valmistumisvuoden ja suunnittelijan lisäksi nämä rakennuksen tuntomerkit. Tilastokeskuksen postinumeroalueluokituksessa Paloperän nimi esiintyy yhdessä Hirvasvaaran kanssa: Sallaan kuuluva postinumeroalue 98760 on nimeltään Hirvasvaara–Paloperä.",
+    "sources": {
+      "https://helda.helsinki.fi/server/api/core/bitstreams/55438336-c55c-4672-95e2-01625a257947/content?utm_source=openai#page=85": "# Paloperä\n\nPaloperä on Sallan eteläisin kylä Posi",
+      "https://stat.fi/fi/luokitukset/corrmaps/kunta_1_20220101%23postinumeroalue_1_20220101?utm_source=openai": "Vuoden 2022 kuntien ja postinumeroalueiden välinen luokitusavain | Tilastokeskus"
+    },
+    "published": "2026-12-21T11:05:05.769095+02:00",
+    "deadline": "2027-01-26T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
   }
 }
