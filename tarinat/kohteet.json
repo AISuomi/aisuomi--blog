@@ -811,5 +811,53 @@
     "status": "active",
     "fact_checked": true,
     "editorial_version": 5
+  },
+  "43758": {
+    "id": "43758",
+    "title": "Ala-Kittilän kylä Parvajoen suulla",
+    "auction_title": "Ala-Kittilä * Sarvivaara juurelta määräala metsämaata yhteisosuuksin * pieni ajopolku perille asti",
+    "url": "https://huutomylly.fi/huutokaupat/ala-kittila-sarvivaara-juurelta-maaraala-metsamaata-yhteisosuuksin-pieni-ajopolku-perille-asti-43758",
+    "body": "Vuoden 1648 kartoissa Ala-Kittilän asutus keskittyy Parvajoen suulle, kohtaan, jossa Parvajoki laskee Ounasjokeen. Vuoden 1696 verokirja antaa kylästä toisenlaisen kuvan: Ala-Kittilään merkittiin kolme verotaloa, kun taas Kittilän kirkonkylän puolelle merkittiin yksi.\n\nKylän rakenteesta kertoo pohjois–eteläsuuntainen Vanhatie, jonka varrelle Ala-Kittilän talot sijoittuivat. Kittilän kunnan rakennuskulttuuriselvityksen mukaan kylään ei muodostunut tiivistä keskustaa. Kartat paikantavat asutuksen jokien yhtymäkohtaan, ja Vanhatie kertoo, miten talot sijoittuivat kylässä.",
+    "sources": {
+      "https://www.doria.fi/bitstream/handle/10024/137743/2843tie.pdf?isAllowed=y&sequence=1&utm_source=openai#page=23": "22 — Yleisten teiden ympäristön tilaselvitys - Maaseututaajamat",
+      "https://kittila.fi/sites/default/files/2021-09/Kirkonkyl%C3%A4n%20osayleiskaavan%20kaavaselostus.pdf?utm_source=openai#page=21": "Microsoft Word - Kittila_OYK_kaavaselostus_KV26032012.doc",
+      "https://kittila.fi/sites/default/files/2022-03/Kaavaselostus%20Alakittil%C3%A4n%20asemakaavaluonnos.pdf?utm_source=openai#page=9": "FCG FINNISH CONSULTING GROUP OY  Selostus, luonnos  6 (67)"
+    },
+    "published": "2026-12-22T03:31:56.593272+02:00",
+    "deadline": "2027-01-27T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
+  },
+  "43857": {
+    "id": "43857",
+    "title": "Mylly, joka antoi Suukoskelle toisen nimen",
+    "auction_title": "Ylläsjoki varrelta pieni pala Lappia * kalaisat vedet, kelkkareitti lähellä & lumiset talvet",
+    "url": "https://huutomylly.fi/huutokaupat/yllasjoki-varrelta-pieni-pala-lappia-kalaisat-vedet-kelkkareitti-lahella-lumiset-talvet-43857",
+    "body": "Kolarissa Ylläsjoen Suukoski tunnetaan myös Myllykoskena. Museoviraston mukaan nimi juontuu kosken rannalla sijainneesta vesimyllystä. Mylly on merkitty sekä vuoden 1831 että vuoden 1845 karttaan, mutta kumpikaan kartta ei kerro varmasti, kummalla rannalla se sijaitsi.\n\nPaikalta ei ole tunnistettu varmoja myllyrakenteita. Museovirasto on silti kirjannut myllynpaikan kulttuuriperintökohteeksi sen kulttuurihistoriallisen merkityksen vuoksi. Kartat kertovat myllystä mutta jättävät rannan arvoitukseksi. Kosken toinen nimi puolestaan kantaa muistoa myllystä.",
+    "sources": {
+      "https://www.kyppi.fi/palveluikkuna/mjreki/read/asp/r_kohde_det.aspx?KOHDE_ID=1000098625": "Kulttuuriympäristön palveluikkuna"
+    },
+    "published": "2026-12-22T03:32:24.340892+02:00",
+    "deadline": "2027-01-28T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
+  },
+  "43752": {
+    "id": "43752",
+    "title": "Juomapadan syvyys jäi arvoitukseksi",
+    "auction_title": "Hirvasvaara * Oulankajoki rantaa * Porokoski * pieni metsämääräala Lapista * Yhteisosuudet",
+    "url": "https://huutomylly.fi/huutokaupat/hirvasvaara-oulankajoki-rantaa-porokoski-pieni-metsamaaraala-lapista-yhteisosuudet-43752",
+    "body": "Sallassa Aholanvaaran kylän eteläpuolella sijaitsevassa Kalliovaarassa on neljä hiidenkirnua. Paikalliset asukkaat antoivat niistä suurimmalle nimen Juomapata. Sen halkaisija on 13–15,5 metriä, mutta vuoden 1996 tutkimuksessa tarkkaa syvyyttä ei saatu selville: pohjalla oli lohkareikkoa.\n\nJuomapadan ja kolmen muun kirnun sileät reunat syntyivät, kun jäätikön sulamisvedet pyörittivät kiviä kallion pinnalla jääkauden lopulla. Pyörivät kivet toimivat hiomakivinä ja kuluttivat kallioon syvennykset. Niistä suurimman leveyttä voitiin mitata, mutta pohjan lohkareet jättivät syvyyden avoimeksi.",
+    "sources": {
+      "https://julkaisut.valtioneuvosto.fi/server/api/core/bitstreams/4b07b16d-859c-49fd-af72-e6f91de7a861/content?utm_source=openai#page=26": "LAPIN YMPÄRISTÖKESKUKSEN",
+      "https://orient-murman.ru/images/map/Barents_tour_for_geotourists_large_pdf.pdf#page=15": "BARENTS TOUR FOR GEOTOURISTS"
+    },
+    "published": "2026-12-22T03:33:13.498977+02:00",
+    "deadline": "2027-01-28T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
   }
 }
