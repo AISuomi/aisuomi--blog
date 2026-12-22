@@ -323,7 +323,7 @@
     },
     "published": "2026-12-09T03:55:29.452116+02:00",
     "deadline": "2026-12-23T18:30:00+02:00",
-    "status": "active",
+    "status": "unknown",
     "fact_checked": true,
     "editorial_version": 5
   },
@@ -856,6 +856,53 @@
     },
     "published": "2026-12-22T03:33:13.498977+02:00",
     "deadline": "2027-01-28T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
+  },
+  "43662": {
+    "id": "43662",
+    "title": "Honkavaaranvuoman karuus vaihtuu etelässä rimpiletoksi",
+    "auction_title": "Ala-Kittilä Honkavaaranvuoma *Sarvivaara juurelta määräala yhteisosuuksin *Metsämaa suo kelkkareitti",
+    "url": "https://huutomylly.fi/huutokaupat/ala-kittila-honkavaaranvuoma-sarvivaara-juurelta-maaraala-yhteisosuuksin-metsamaa-suo-kelkkareitti-43662",
+    "body": "Ala-Kittilän seudulla Honkavaaranvuoman pohjois- ja eteläosa kertovat eri puolista samaa suota. Karussa pohjoisosassa reunoja reunustaa rahkaräme, ja keskellä on märkiä rimpinevoja. Eteläosassa suokasvillisuus muuttuu ravinteikkaammaksi: siellä rimpineva on keskiravinteista, ja paikoin sen tilalla on ravinteikasta rimpilettoa. Pohjoisen ja etelän ero näkyy siis paitsi kasvillisuuden ravinteisuudessa myös suotyypeissä.\n\nHonkavaaranvuoma on osa 478 hehtaarin suokokonaisuutta. Siihen kuuluvat myös Ruostevuoma ja Ahvenvuoma, ja kokonaisuus ulottuu Ahvenjärvelle saakka.",
+    "sources": {
+      "https://kittila.fi/sites/default/files/2021-09/Kirkonkyl%C3%A4n%20osayleiskaavakartta.pdf#page=1": "Kaasko\n190\nKaaskonpalo\nZ\n180\nTelakönkäänpalo\nOkkul",
+      "https://rovakaira.fi/wp-content/uploads/2024/06/Lunastuslupahakemus_PKJ-KIT.pdf#page=77": "ROVAKAIRALUNASTUSLUPAHAKEMUS        1(6)22.4.2024Omexom / S LaivonenMaanmittauslaitosPL 84"
+    },
+    "published": "2026-12-23T00:04:43.499857+02:00",
+    "deadline": "2027-01-31T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
+  },
+  "43639": {
+    "id": "43639",
+    "title": "Piesjoen hietikolta kolmen noidanlukon kedolle",
+    "auction_title": "Biesjohka Piesjoki * pala kairaa * yhteisosuudet * Biesjohskáidi Gáregasnjárga Karigasniemi",
+    "url": "https://huutomylly.fi/huutokaupat/biesjohka-piesjoki-pala-kairaa-yhteisosuudet-biesjohskaidi-garegasnjarga-karigasniemi-43639",
+    "body": "Karigasniemen pohjoispuolella Utsjoella Piesjoen eteläpuolinen laaja rantahietikko vaihettuu kuivaksi niityksi eli kedoksi. Karigasniemen osayleiskaavan luontoselvityksessä hietikolla havaittiin tenonajuruohoa ja rantavehnää. Rannan katajakedoilta löytyi puolestaan kolme noidanlukkolajia: pohjannoidanlukko, ketonoidanlukko ja suikeanoidanlukko. Luontoselvityksessä hietikko ja katajakedot on kirjattu eri kohteiksi. Piesjoen rannasta piirtyy näin kaksi erilaista kasvupaikkaa: laaja hietikko tenonajuruohoineen ja rantavehnineen sekä kuivat katajakedot, joilta kirjattiin kolmen eri noidanlukon havainnot.",
+    "sources": {
+      "https://paliskunnat.fi/lausuntopyynnot2022/YM_Tenonlaakson_maisemansuojelualue_2-2-2022.pdf?utm_source=openai#page=13": "# TENONLAAKSON MAISEMANHOITOALUE",
+      "https://www.utsjoki.fi/wp-content/uploads/2019/07/kaavaselostuskarigasehdotus26092006jakelu.pdf#page=110": "Microsoft Word - Kaavaselostus_Karigas_ehdotus26092006_jakelu.doc"
+    },
+    "published": "2026-12-23T00:05:23.670548+02:00",
+    "deadline": "2027-01-31T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
+  },
+  "43841": {
+    "id": "43841",
+    "title": "Kattilamaan dyynit paljastavat muinaisen tuulen suunnan",
+    "auction_title": "Kattilamaa Kurtakko, Iso Myllyjärvi * pala lampea, metsämaata, suomaista - kaikenlaista",
+    "url": "https://huutomylly.fi/huutokaupat/kattilamaa-kurtakko-iso-myllyjarvi-pala-lampea-metsamaata-suomaista-kaikenlaista-43841",
+    "body": "Kolarin ja Kurtakon välisen tien varrella Kattilamaassa on pitkänomainen dyyniketju, jonka kaaret avautuvat länsiluoteeseen. Kaaret kertovat, mistä suunnasta tuuli puhalsi dyynejä muodostaessaan. Ympäristöministeriön inventoinnin mukaan ketju koostuu kahdesta tai kolmesta loivasti U:n muotoisesta paraabelidyynistä.\n\nHiekka oli peräisin muinaisen Muonionjoen ja Ylläsjoen yhtymäkohdan suistosta. Kun suisto paljastui Ancylusjärven veden alta, länsiluoteesta puhaltanut tuuli kasasi sen hiekkaa selänteiksi. Kattilamaan kaarevissa selänteissä näkyy siten sekä jokien että tuulen jälki: hiekka on suistosta, mutta kaarien suunta kertoo tuulesta.",
+    "sources": {
+      "https://wwwd3.ymparisto.fi/d3/Tuura/pdf/TUU-13-170.pdf": "https://wwwd3.ymparisto.fi/d3/Tuura/pdf/TUU-13-170.pdf"
+    },
+    "published": "2026-12-23T00:06:15.468178+02:00",
+    "deadline": "2027-02-02T18:30:00+02:00",
     "status": "active",
     "fact_checked": true,
     "editorial_version": 5
