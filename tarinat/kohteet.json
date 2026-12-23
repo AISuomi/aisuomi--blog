@@ -339,7 +339,7 @@
     },
     "published": "2026-12-10T07:48:32.369282+02:00",
     "deadline": "2026-12-24T18:30:00+02:00",
-    "status": "active",
+    "status": "unknown",
     "fact_checked": true,
     "editorial_version": 5
   },
@@ -903,6 +903,38 @@
     },
     "published": "2026-12-23T00:06:15.468178+02:00",
     "deadline": "2027-02-02T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
+  },
+  "43840": {
+    "id": "43840",
+    "title": "Kun Myllymaalle kerääntyi 700 tavia",
+    "auction_title": "Kattilamaa Kurtakko, Iso Myllyjärvi * pala peltoa & metsämaata tien viereltä",
+    "url": "https://huutomylly.fi/huutokaupat/kattilamaa-kurtakko-iso-myllyjarvi-pala-peltoa-metsamaata-tien-vierelta-43840",
+    "body": "Kolarissa, Kurtakon kylän länsipuolella, Myllymaan tulvapellot ja pieni lampi muodostavat 23 hehtaarin lintualueen. Kevätmuuton havaintoaineistoon on kirjattu alueelta jopa 700 tavin kerääntymä. Tavien määrä kertoo, kuinka suuri joukko muuttolintuja voi pysähtyä samalle alueelle. Myllymaa ei ole vain tavien levähdyspaikka: Lapin lintutieteellinen yhdistys on tunnistanut sen maakunnallisesti merkittäväksi levähdyspaikaksi niin vesilinnuille kuin kahlaajille. Kevätmuutolla Kurtakon länsipuolen tulvapellot ovat siis monenlaisten muuttolintujen pysähdyspaikka.",
+    "sources": {
+      "https://storage.googleapis.com/tiedostot-birdlife-fi/alueet/maali/lly-maaliraportti.pdf?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=371242900387-compute%40developer.gserviceaccount.com%2F20261101%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261101T230947Z&X-Goog-Expires=900&X-Goog-Signature=e12b0e210b99432cad6ab23b3173c57035abbfc2afa7fbcf24f83ba84803206ddb84f312bace042a910a89d5b8778ade7f1ed4502ae0b7dd7cd01ecba52b9d6693e4047cc4f23189c641ca6d8ebbb2684f042b663e37edc229d185cec644bacac44173d5134e30d67acb5a199a6c555bb23198efe86d1022c2e85dc8f7cb288cc8d2fed5460ad4d4d811533463ec057097fcf155d6e4d1a48c2b76b94b7f53968a4483ddc3c5669f0db3b53b82261f84a0949bbfc7d2488bb2b058759c55a4876fa454987319c87b1476276788ae50a6189697019a8b46629190c49246bd3cb45744e18aae6b45f99ac335cca574e361f68f3cbdbc76058243081e29d638cd59&X-Goog-SignedHeaders=host&response-content-disposition=inline%3B+filename%3D%22lly-maaliraportti.pdf%22#page=13": "LAPIN MAAKUNNALLISESTI TÄRKEÄT LINTUALUEET",
+      "https://lauda.ulapland.fi/server/api/core/bitstreams/907a48c2-d78c-46ef-a3a7-e238c0e80839/content?utm_source=openai#page=15": "## Lapin tärkeät lintualueet — sivut 26–27",
+      "https://www.birdlife.fi/suojelu/alueet/maali/yhdistysten-maali-raportit/": "BirdLife Suomi | Yhdistysten MAALI-raportit"
+    },
+    "published": "2026-12-24T01:06:15.562906+02:00",
+    "deadline": "2027-02-02T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
+  },
+  "43848": {
+    "id": "43848",
+    "title": "Kapea harju mutkittelee kahden järven välissä",
+    "auction_title": "Kangosjärvi * tie/ajopolku perille * määräala metsämaata * osuudet yhteisiin",
+    "url": "https://huutomylly.fi/huutokaupat/kangosjarvi-tieajopolku-perille-maaraala-metsamaata-osuudet-yhteisiin-43848",
+    "body": "Kangosjärven lounaispuolella Muoniossa Ison ja Pienen Harjujärven välissä kulkee kapea, jyrkkärinteinen harjuselänne. Sen linja mutkittelee järvien välissä, mutta eteläosassa selänne levenee. Siellä maaston muotoja ovat matalat harjanteet, kummut ja pienet suppakuopat.\n\nHarjualueen kaakkoisosassa on harjudelta. Lapin ELY-keskuksen harjuinventoinnin mukaan deltan kerrostuma on ohut ja lepää kallio- ja moreenikohouman päällä. Saman harjumuodostuman piirteitä ovat siis sekä järvien välinen jyrkkä selänne että eteläosan pienet painanteet.",
+    "sources": {
+      "https://www.doria.fi/bitstream/handle/10024/193748/Raportteja_52_2025.pdf?sequence=5#page=38": "Muonion arvokkaat harjualueet"
+    },
+    "published": "2026-12-24T01:06:50.288607+02:00",
+    "deadline": "2027-02-03T18:30:00+02:00",
     "status": "active",
     "fact_checked": true,
     "editorial_version": 5
