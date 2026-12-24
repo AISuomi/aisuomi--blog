@@ -954,5 +954,37 @@
     "status": "active",
     "fact_checked": true,
     "editorial_version": 5
+  },
+  "43852": {
+    "id": "43852",
+    "title": "Konttajärven rannoilla säilyi pala Pellon rakennushistoriaa",
+    "auction_title": "Määräala Lapista * osuudet yhteisiin * metsämaa, touhutontti, tukikohta * Konttajärvi",
+    "url": "https://huutomylly.fi/huutokaupat/maaraala-lapista-osuudet-yhteisiin-metsamaa-touhutontti-tukikohta-konttajarvi-43852",
+    "body": "Konttajärvellä perinteiset pihapiirit muodostavat viljelysten keskellä nauhan, joka kiertää järven rantaa. Kylän vanhimmat rakennukset ovat pääosin 1800-luvun lopulta ja 1900-luvun alkupuolelta. Pellon historiikissa Konttajärvi erottuu muista kunnan kylistä: se oli ainoa kylä, joka säästyi vetäytyvien saksalaisjoukkojen poltoilta Lapin sodassa. Muualla Pellossa poltoilta säästyi yksittäisiä rakennuksia. Konttajärvellä sotaa edeltävä rakennusperintö näkyy yksittäisiä rakennuksia laajempana kokonaisuutena, järvenrantaa kiertävissä pihapiireissä ja niitä ympäröivissä viljelyksissä.",
+    "sources": {
+      "https://www.ymparisto.fi/sites/default/files/documents/Hirvasj%C3%A4rven%20tuulivoimahanke_YVA-selostus.pdf#page=160": "Hirvasjärven tuulivoimahanke - YVA-selostus",
+      "https://asiakas.kotisivukone.com/files/kylayhdistys.kotisivukone.com/lansi-lapin_maakuntakaava_2011142-8-5851.pdf?utm_source=openai#page=172": "Microsoft Word - LÄNSI_LAPPI_selostus_15.8.2011",
+      "https://www.pello.fi/kunta-ja-hallinto/pellon-historiaa.html?utm_source=openai": "Pellon historiaa - Pellon kunta"
+    },
+    "published": "2026-12-25T01:31:39.753780+02:00",
+    "deadline": "2027-02-04T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
+  },
+  "43777": {
+    "id": "43777",
+    "title": "Pororaitojen ja hevosmiesten yöpaikka Aarniniemessä",
+    "auction_title": "Teppanan Kotajärvi rantaa * Aarniniemi, n.5100m2 määräala * ajopolku perille * Anár Inari Sápmi",
+    "url": "https://huutomylly.fi/huutokaupat/teppanan-kotajarvi-rantaa-aarniniemi-n5100m2-maaraala-ajopolku-perille-anar-inari-sapmi-43777",
+    "body": "Miihkalijärven itärannalla Inarissa sijaitseva Aarniniemi oli Reisuvuon matkaajien yöpymispaikka. Metsähallituksen nimistöselvityksessä paikka tunnetaan myös nimellä Aarninjargâ. Aarniniemen uudistilan perustivat Aabram Aikio ja Valpu Aikio, omaa sukua Saijets. Siellä yöpyivät niin pororaidoilla kulkeneet matkalaiset kuin hevosmiehetkin. Vuonna 1900 Aabram Aikio rakennutti Aarniniemeen hevostallin. Talli on nimistöselvityksen antama yksityiskohta paikasta, jossa kaksi erilaista tapaa kulkea näkyi yöpyjissä: osa saapui pororaidolla, osa hevosella.",
+    "sources": {
+      "https://julkaisut.metsa.fi/wp-content/uploads/sites/2/2021/10/a144.pdf?utm_source=openai#page=168": "168\n\n# A\n\n## Aarniniemi – Aarninjargâ ”Aarneniemi”"
+    },
+    "published": "2026-12-25T01:32:31.986427+02:00",
+    "deadline": "2027-02-07T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
   }
 }
