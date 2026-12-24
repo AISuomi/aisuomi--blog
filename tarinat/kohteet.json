@@ -938,5 +938,21 @@
     "status": "active",
     "fact_checked": true,
     "editorial_version": 5
+  },
+  "43860": {
+    "id": "43860",
+    "title": "Lapin sodalta säästynyt Kittilän puukirkko",
+    "auction_title": "Tienvarrelta pala Lapin maata * Levi 20km Kittilä 4km * metsämaa suo vaunuparkki * osuudet yhteisiin",
+    "url": "https://huutomylly.fi/huutokaupat/tienvarrelta-pala-lapin-maata-levi-20km-kittila-4km-metsamaa-suo-vaunuparkki-osuudet-yhteisiin-43860",
+    "body": "Vuonna 1944 Kittilän puukirkko säästyi polttamiselta Lapin sodassa. Se on Kittilän kirkonkylän vanhin rakennus, mutta sen saarnastuoli on itse kirkkoa vanhempi. Vuodelta 1687 peräisin oleva saarnastuoli on lähtöisin Keminmaan vanhasta kirkosta.\n\nPääosin Carl Ludvig Engelin suunnittelema puukirkko valmistui vuonna 1831. Kittilän kirkkoa ei rakennettu ristin muotoon: se valmistui pitkäkirkkona ja sai ristikirkon muotonsa vasta vuosien 1886–1887 laajennuksessa. Saarnastuolin ja kirkkorakennuksen valmistumisvuosien väliin jää 144 vuotta.",
+    "sources": {
+      "https://finna.fi/Record/museovirasto.A3293BE5BEBCC3FEC8DB864910311E09/UserComments?lng=en-gb&utm_source=openai": "Kittilän kirkko | Finnish Heritage Agency | Finna.fi",
+      "https://www.kittilanseurakunta.fi/kirkko-ja-tilat/kirkko?utm_source=openai": "Kirkko - Kittilän seurakunta"
+    },
+    "published": "2026-12-24T13:36:26.534356+02:00",
+    "deadline": "2027-02-04T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
   }
 }
