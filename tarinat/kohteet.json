@@ -986,5 +986,20 @@
     "status": "active",
     "fact_checked": true,
     "editorial_version": 5
+  },
+  "43757": {
+    "id": "43757",
+    "title": "Jaurujoen uittopadosta jäi valli kummallekin rannalle",
+    "auction_title": "Tiukuselkä * määräala metsämaata tienvarrelta * Yhteisosuudet * vaunuparkki puuhapalsta",
+    "url": "https://huutomylly.fi/huutokaupat/tiukuselka-maaraala-metsamaata-tienvarrelta-yhteisosuudet-vaunuparkki-puuhapalsta-43757",
+    "body": "Sallassa Jaurujoen molemmilla rannoilla on kivestä ja maasta koottu valli. Ne ovat jäännöksiä uittopadosta, jota kutsutaan myös uittotammeksi. Itärannan vallin päällä on padosta purettua puutavaraa. Padon jäännös erottuu vuoden 1957 ilmakuvassa, mutta kuva ei kerro, milloin pato rakennettiin. Museoviraston muinaisjäännösrekisteri ajoittaa padon 1900-luvulle. Rekisterin kohdekuvaus nostaa esiin mahdollisen yhteyden seudun 1920-luvun savottoihin, mutta yhteys ei ole varma.",
+    "sources": {
+      "https://www.kyppi.fi/palveluikkuna/mjreki/read/asp/r_kohde_det.aspx?KOHDE_ID=1000055145": "Kulttuuriympäristön palveluikkuna"
+    },
+    "published": "2026-12-25T08:13:46.293317+02:00",
+    "deadline": "2027-02-07T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
   }
 }
