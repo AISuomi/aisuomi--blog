@@ -1001,5 +1001,55 @@
     "status": "active",
     "fact_checked": true,
     "editorial_version": 5
+  },
+  "43853": {
+    "id": "43853",
+    "title": "Lapin sodan tuhoilta säästynyt Konttajärvi",
+    "auction_title": "Tienvarrelta määräala * osuudet yhteisiin * vaunuparkki, touhutontti, tukikohta * Konttajärvi",
+    "url": "https://huutomylly.fi/huutokaupat/tienvarrelta-maaraala-osuudet-yhteisiin-vaunuparkki-touhutontti-tukikohta-konttajarvi-43853",
+    "body": "Pellon Konttajärvellä perinteiset pihapiirit muodostavat viljelysten keskellä nauhan, joka seuraa järven rantaa. Kylän keskus sijaitsee pohjoisrannalla. Vanhimmat rakennukset ovat 1800-luvun lopulta ja 1900-luvun alkupuolelta, ajalta ennen Lapin sotaa. Sodassa Konttajärvi säästyi saksalaisten poltetun maan taktiikan tuhoilta. Kylän historiasta kertoo sekä se, mitä sodassa ei tapahtunut, että se, mitä rannalla on säilynyt: sotaa vanhempia rakennuksia ja järven rantaviivaa mukaileva pihapiirien ketju.",
+    "sources": {
+      "https://www.pello.fi/kunta-ja-hallinto/elinvoimaiset-kylat/konttajarvi.html?utm_source=openai": "Konttajärvi - Pellon kunta",
+      "https://www.ymparisto.fi/sites/default/files/documents/Hirvasj%C3%A4rven%20tuulivoimahanke_YVA-selostus.pdf#page=160": "Hirvasjärven tuulivoimahanke - YVA-selostus",
+      "https://www.pello.fi/kunta-ja-hallinto/pellon-historiaa.html": "Pellon historiaa - Pellon kunta"
+    },
+    "published": "2026-12-26T02:08:34.494104+02:00",
+    "deadline": "2027-02-09T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
+  },
+  "43854": {
+    "id": "43854",
+    "title": "Rautusjärven rantapellot ja talonpoikaispihat",
+    "auction_title": "Rautuskylä * Mantovaara * puolenhehtaarin määräala Lapin maata * osuudet yhteisiin",
+    "url": "https://huutomylly.fi/huutokaupat/rautuskyla-mantovaara-puolenhehtaarin-maaraala-lapin-maata-osuudet-yhteisiin-43854",
+    "body": "Kittilän Rauduskylässä, jota kutsutaan myös Rautuskyläksi, talot ja pellot myötäilevät Rautusjärven etelä- ja länsirantaa. Osa rantapelloista raivattiin suosta. Loivasti kumpuilevassa maastossa perinteiset pihapiirit sijaitsevat väljästi ja avautuvat järvelle päin. Rannat jäsentävät kylämaisemaa kahdella tavalla: pellot seuraavat rantaviivaa, ja pihat suuntautuvat kohti järveä. Kylän vanha rakennuskanta on pääosin 1800-luvun lopulta ja 1900-luvun alkupuolelta. Kittilän kunnan kaavaselostus ajoittaa Juholan, yhden kylän kantataloista, 1860-luvulle.",
+    "sources": {
+      "https://kittila.fi/kunta-ja-paatoksenteko/tietoa-kittilasta/kylat/rauduskyla?utm_source=openai": "Rauduskylä | Kittilä",
+      "https://kittila.fi/sites/default/files/2021-09/Kaavaselostus%2C%20sivut%2071-79.pdf#page=4": "Microsoft Word - Levi OYK Selostus 25.02.2008.doc",
+      "https://kittila.fi/sites/default/files/2021-09/Kaavaselostus%2C%20sivut%2080-85.pdf#page=1": "Microsoft Word - Levi OYK Selostus 25.02.2008.doc"
+    },
+    "published": "2026-12-26T02:09:09.271574+02:00",
+    "deadline": "2027-02-10T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
+  },
+  "43855": {
+    "id": "43855",
+    "title": "Nivunkijärven ympärillä on seudun vanhinta kallioperää",
+    "auction_title": "Nivunkijoki osin omaksi * suomaista metsää valtionrajalta yhteisosuuksin * Puuttuuko passipaikka?",
+    "url": "https://huutomylly.fi/huutokaupat/nivunkijoki-osin-omaksi-suomaista-metsaa-valtionrajalta-yhteisosuuksin-puuttuuko-passipaikka-43855",
+    "body": "Muonion Nivunkijärven pohjois-, itä- ja eteläpuolella esiintyy pohjagneissiä, jonka iäksi on arvioitu 2,6–3 miljardia vuotta. Se on Jerisjärven ja Äkäsjärven osayleiskaavassa selvitetyn alueen vanhinta kallioperää.\n\nJerisjärvi ja Äkäsjärvi puolestaan sijaitsevat alueella, jonka graniitit ja granodioriitit ovat noin 1,8–1,9 miljardin vuoden ikäisiä. Jo ikäarvioiden lähimpiä päitä vertaamalla eroa kertyy noin 700 miljoonaa vuotta: Nivunkijärven pohjagneissin ikäarvion alaraja on sen verran korkeampi kuin graniittien ja granodioriittien ikäarvion yläraja.",
+    "sources": {
+      "https://www.muonio.fi/media/ahallinto/kaavoitus/lainvoimaiset-kaavat/jeris-akasjarvi/jerisjarvi-akasjarvi-selostus-lainvoimainen.pdf?utm_source=openai#page=57": "2012-11-12_tark_2014-8-26_tark_2015-12-3_Jerisjärvi-Äkäsjärvi selostus_lainvoimainen",
+      "https://www.muonio.fi/media/ahallinto/kaavoitus/lainvoimaiset-kaavat/jeris-akasjarvi/jerisjarvi-akasjarvi-selostus-lainvoimainen.pdf#page=57": "2012-11-12_tark_2014-8-26_tark_2015-12-3_Jerisjärvi-Äkäsjärvi selostus_lainvoimainen"
+    },
+    "published": "2026-12-26T02:09:43.451241+02:00",
+    "deadline": "2027-02-11T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
   }
 }
