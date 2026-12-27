@@ -1051,5 +1051,38 @@
     "status": "active",
     "fact_checked": true,
     "editorial_version": 5
+  },
+  "43640": {
+    "id": "43640",
+    "title": "Piesjoen hietikolta noidanlukkojen kedoille",
+    "auction_title": "Karigasniemi Piesjoki Biesjohskáidi * tunturipuron uoma * Tenon rantaan n.500m * Osuudet yhteisiin",
+    "url": "https://huutomylly.fi/huutokaupat/karigasniemi-piesjoki-biesjohskaidi-tunturipuron-uoma-tenon-rantaan-n500m-osuudet-yhteisiin-43640",
+    "body": "Karigasniemen seudulla Piesjoen eteläpuolella laaja rantahietikko vaihtuu vähitellen kuivaksi niityksi eli kedoksi. Utsjoen kunnan luontoselvityksessä hietikolla havaittiin rantavehnää ja tenonajuruohoa. Tenonajuruoho on tyypillinen kasvi Tenon ja sen sivuvesien hiekkarannoilla. Piesjoen rantakatajikoiden kedoilta löytyi puolestaan kolme noidanlukkolajia: pohjannoidanlukko, ketonoidanlukko ja suikeanoidanlukko. Luontoselvityksen kasvilöydöt piirtävät Piesjoen etelärannasta kuvan, jossa hiekkarantojen tyypillinen laji ja ketojen kolme noidanlukkoa kuuluvat samaan rantamaisemaan.",
+    "sources": {
+      "https://www.utsjoki.fi/wp-content/uploads/2022/09/karigasniemi-kaavaselostusluonnosmra30.pdf?utm_source=openai#page=13": "Microsoft Word - Karigasniemi kaavaselostusluonnosMRA30",
+      "https://www.utsjoki.fi/wp-content/uploads/2019/07/kaavaselostuskarigasehdotus26092006jakelu.pdf#page=62": "Microsoft Word - Kaavaselostus_Karigas_ehdotus26092006_jakelu.doc",
+      "https://publikasjoner.nve.no/rapport/2014/rapport2014_29.pdf?utm_source=openai#page=12": "NVE"
+    },
+    "published": "2026-12-27T03:38:38.175976+02:00",
+    "deadline": "2027-02-14T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
+  },
+  "43918": {
+    "id": "43918",
+    "title": "Kevätmuutto pysähtyy Myllymaan tulvapelloille",
+    "auction_title": "Myllymaa Kurtakko n.100000m2 määräala * suo, soistuva, suomainen * umpihankikelkkailu suopotkupallo",
+    "url": "https://huutomylly.fi/huutokaupat/myllymaa-kurtakko-n100000m2-maaraala-suo-soistuva-suomainen-umpihankikelkkailu-suopotkupallo-43918",
+    "body": "Kolarin Kurtakossa vesilinnut ja kahlaajat levähtävät kevätmuutollaan Myllymaan tulvapelloilla. Paikka on muuttolinnuille maakunnallisesti merkittävä levähdysalue. Lapin lintutieteellisen yhdistyksen havaintokatsaukseen se on kirjattu nimellä ”Kolari, Kurtakko Myllymaa”.\n\nMyllymaan lintualue ei kuitenkaan koostu pelkästään tulvapelloista: siihen kuuluu myös pieni lampi. Linnusto ei liioin rajoitu kevätmuutolla pysähtyviin lintuihin. Alueen pesimälinnustoon kuuluvat muun muassa mustakurkku-uikku, kuovi ja liro. Samalla lintualueella näkyy siis kaksi puolta lintujen vuodesta: levähdys muuttomatkalla ja pesintä.",
+    "sources": {
+      "https://www.lly.fi/wp-content/uploads/2020/01/katsaus-2019-1.pdf?utm_source=openai#page=5": "# 2019 Lapin lintukatsaus",
+      "https://storage.googleapis.com/tiedostot-birdlife-fi/alueet/maali/lly-maaliraportti.pdf?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=371242900387-compute%40developer.gserviceaccount.com%2F20261101%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261101T230947Z&X-Goog-Expires=900&X-Goog-Signature=e12b0e210b99432cad6ab23b3173c57035abbfc2afa7fbcf24f83ba84803206ddb84f312bace042a910a89d5b8778ade7f1ed4502ae0b7dd7cd01ecba52b9d6693e4047cc4f23189c641ca6d8ebbb2684f042b663e37edc229d185cec644bacac44173d5134e30d67acb5a199a6c555bb23198efe86d1022c2e85dc8f7cb288cc8d2fed5460ad4d4d811533463ec057097fcf155d6e4d1a48c2b76b94b7f53968a4483ddc3c5669f0db3b53b82261f84a0949bbfc7d2488bb2b058759c55a4876fa454987319c87b1476276788ae50a6189697019a8b46629190c49246bd3cb45744e18aae6b45f99ac335cca574e361f68f3cbdbc76058243081e29d638cd59&X-Goog-SignedHeaders=host&response-content-disposition=inline%3B+filename%3D%22lly-maaliraportti.pdf%22&utm_source=openai#page=13": "LAPIN MAAKUNNALLISESTI TÄRKEÄT LINTUALUEET"
+    },
+    "published": "2026-12-27T03:39:10.567014+02:00",
+    "deadline": "2027-02-18T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
   }
 }
