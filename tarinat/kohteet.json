@@ -1084,5 +1084,21 @@
     "status": "active",
     "fact_checked": true,
     "editorial_version": 5
+  },
+  "43911": {
+    "id": "43911",
+    "title": "Suksijärven pyyntikuoppien ikä on arvoitus",
+    "auction_title": "Pala Lappia tienvarrelta * osuudet yhteisiin * Lompolo * vaunuparkki taukopaikka puuhapalsta",
+    "url": "https://huutomylly.fi/huutokaupat/pala-lappia-tienvarrelta-osuudet-yhteisiin-lompolo-vaunuparkki-taukopaikka-puuhapalsta-43911",
+    "body": "Suksijärven itärannalla on pyyntikuoppia, jotka Museovirasto on kirjannut kiinteäksi muinaisjäännökseksi. Arkeologi Hannu Kotivuori inventoi kuopat vuonna 1998. Inventoinnin vuosi tunnetaan, mutta itse kuoppien ikää ei ole määritetty muinaisjäännösrekisterissä.\n\nPulju-Lompolon kylähistoriassa peuranpyynti mainitaan kalastuksen rinnalla yhtenä alueen metsäsaamelaisten elinkeinoista. Tieto kertoo pyynnin merkityksestä seudulla, mutta ei vastaa kysymykseen siitä, keitä Suksijärven kuopat kaivoivat. Muinaisjäännösrekisterissä niitä ei ole yhdistetty mihinkään tiettyyn asukasryhmään.",
+    "sources": {
+      "https://www.kyppi.fi/palveluikkuna/mjreki/read/asp/r_kohde_det.aspx?KOHDE_ID=1000000817&utm_source=openai": "Kulttuuriympäristön palveluikkuna",
+      "https://www.kittilankylat.fi/pulju-lompolo/node/8?utm_source=openai": "Historia | Pulju-Lompolon kylä"
+    },
+    "published": "2026-12-27T10:56:42.730428+02:00",
+    "deadline": "2027-02-14T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
   }
 }
