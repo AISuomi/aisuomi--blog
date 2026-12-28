@@ -1100,5 +1100,39 @@
     "status": "active",
     "fact_checked": true,
     "editorial_version": 5
+  },
+  "43899": {
+    "id": "43899",
+    "title": "Kiven työstöstä jäi jälkiä Kiehvuopion rantaan",
+    "auction_title": "Könkämäeno rantaa * Kiehvuopio * Muonionjoki alku * yhteisosuudet Lätäseno Kelottijärvi Vakkojoki ym",
+    "url": "https://huutomylly.fi/huutokaupat/konkamaeno-rantaa-kiehvuopio-muonionjoki-alku-yhteisosuudet-lataseno-kelottijarvi-vakkojoki-ym-43899",
+    "body": "Enontekiöllä, Kelottijärven pohjoispuolella, Könkämäeno laajenee Kiehvuopioksi. Sen pohjoisrannalla on kivikautinen asuinpaikka. Kansallismuseon kokoelmiin kirjattiin paikalta tehtyjä löytöjä 22. lokakuuta 1973 tunnuksella KM 19180:1–4.\n\nMarkku Torvinen löysi vuoden 1985 tarkastuksessa rannalta kvartsi- ja kvartsiitti-iskoksia. Iskokset ovat kappaleita, jotka irtoavat kivestä sitä työstettäessä. Ne kertovat, että Kiehvuopion pohjoisrannalla työstettiin sekä kvartsia että kvartsiittia. Se, mihin kivikauden vaiheeseen rannan asuinpaikka kuuluu, on jäänyt avoimeksi.",
+    "sources": {
+      "https://www.kyppi.fi/palveluikkuna/mjreki/read/asp/r_kohde_det.aspx?KOHDE_ID=47010090": "Kulttuuriympäristön palveluikkuna",
+      "https://www.kyppi.fi/palveluikkuna/kmloyto/read/asp/r_loyto_det.aspx?LOYTO_ID=9162": "Kulttuuriympäristön palveluikkuna",
+      "https://www.helsinki.fi/fi/tutkimusasemat/tiedepolut/sijainnit/kilpisjarven-tiedepolut/lisatietoa/muinaisia-tyokaluja?utm_source=openai": "Muinaisia työkaluja | Tiedepolut | Helsingin yliopisto"
+    },
+    "published": "2026-12-28T03:17:31.143291+02:00",
+    "deadline": "2027-02-21T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
+  },
+  "43641": {
+    "id": "43641",
+    "title": "Piesjoen hietikolta katajakedolle",
+    "auction_title": "Biesjohka Piesjoki rantaa * pala kairaa * yhteisosuudet * Biesjohskáidi Gáregasnjárga Karigasniemi",
+    "url": "https://huutomylly.fi/huutokaupat/biesjohka-piesjoki-rantaa-pala-kairaa-yhteisosuudet-biesjohskaidi-garegasnjarga-karigasniemi-43641",
+    "body": "Karigasniemen seudulla Utsjoella Piesjoen laaja rantahietikko vaihtuu vähitellen kuivaksi niityksi eli kedoksi. Hietikolla kasvaa rantavehnää ja tenonajuruohoa. Nimestään huolimatta tenonajuruohoa tavataan Piesjoenkin rannalla: se on kangasajuruohon alalaji, jolle jokivarsien hietikot ovat luontainen kasvupaikka.\n\nKatajakedoilla kasvilajisto on toisenlaista. Utsjoen kunnan Karigasniemen osayleiskaavaselostuksessa Piesjoen katajakedoilta mainitaan kolme noidanlukkolajia: pohjannoidanlukko, ketonoidanlukko ja suikeanoidanlukko. Piesjoen varressa sama maisema ulottuu rantavehnän ja tenonajuruohon hietikolta kolmen noidanlukkolajin kedoille.",
+    "sources": {
+      "https://keep.eu/api/project-attachment/14728/get_file/?utm_source=openai#page=69": "# 3.53 Biesjohka (Piesjoki)",
+      "https://www.utsjoki.fi/wp-content/uploads/2019/07/kaavaselostuskarigasehdotus26092006jakelu.pdf": "Microsoft Word - Kaavaselostus_Karigas_ehdotus26092006_jakelu.doc",
+      "https://koivu.luomus.fi/kasviatlas/all_2018.php?utm_source=openai": "https://koivu.luomus.fi/kasviatlas/all_2018.php?utm_source=openai"
+    },
+    "published": "2026-12-28T03:18:16.863800+02:00",
+    "deadline": "2027-02-28T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
   }
 }
