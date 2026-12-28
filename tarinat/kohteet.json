@@ -1134,5 +1134,21 @@
     "status": "active",
     "fact_checked": true,
     "editorial_version": 5
+  },
+  "43915": {
+    "id": "43915",
+    "title": "Väkevä-Tuomas ja Lompolon yksisilmäiset jättiläiset",
+    "auction_title": "Syvä-Tepastojoki rantaa * määräala joenvarrelta * osuudet yhteisiin * Lompolo",
+    "url": "https://huutomylly.fi/huutokaupat/syva-tepastojoki-rantaa-maaraala-joenvarrelta-osuudet-yhteisiin-lompolo-43915",
+    "body": "Pohjois-Kittilässä Syvä Tepastojoen varrella sijaitseva Lompolon kylä on saanut nimensä Lompolojärvestä. Kylän kansanperinteessä sen lähistöllä asui yksisilmäisiä jättiläisiä, joita kutsuttiin staaloiksi eli taaloiksi. Niiden kerrottiin kiusanneen kyläläisiä.\n\nPerinteenkerääjä Samuli Paulaharju tallensi Lompolosta kertomuksen, jossa jättiläisten vastustajaksi asettui paikallinen voimamies Väkevä-Tuomas. Vaikka Tuomaksen nimi korostaa hänen väkevyyttään, kertomuksessa voitto ei ollut pelkän voiman varassa. Tuomas päihitti staalot käyttämällä sekä viekkautta että voimaa.",
+    "sources": {
+      "https://kittila.fi/sites/default/files/2025-01/Kittil%C3%A4%20kartalla%20kyl%C3%A4t%202014.pdf": "https://kittila.fi/sites/default/files/2025-01/Kittil%C3%A4%20kartalla%20kyl%C3%A4t%202014.pdf",
+      "https://www.kittilankylat.fi/pulju-lompolo/content/paikannimist%C3%A4?utm_source=openai": "Paikannimistä | Pulju-Lompolon kylä"
+    },
+    "published": "2026-12-28T10:21:53.160320+02:00",
+    "deadline": "2027-02-21T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
   }
 }
