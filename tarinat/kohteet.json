@@ -1166,5 +1166,21 @@
     "status": "active",
     "fact_checked": true,
     "editorial_version": 5
+  },
+  "43989": {
+    "id": "43989",
+    "title": "Lismajänkän pyyntikuoppien ikä on avoin",
+    "auction_title": "Rautuskylä * Vuotkimarova rinteeltä n.5000m2 määräala * osuudet yhteisiin * pala Lappia *",
+    "url": "https://huutomylly.fi/huutokaupat/rautuskyla-vuotkimarova-rinteelta-n5000m2-maaraala-osuudet-yhteisiin-pala-lappia-43989",
+    "body": "Rautusjärven pohjoisrannalla, Kittilän Lismajänkällä, sijaitsee pyyntikuoppia. Järven rannalla olevan kylän nimi esiintyy kunnan kaavaselostuksessa kahdessa muodossa: Rauduskylä ja Rautuskylä. Museoviraston muinaisjäännösrekisterissä pyyntikuopille on merkitty tarkka inventointivuosi. Arkeologi Hannu Kotivuori inventoi kohteen vuonna 1998. Vuosiluku ajoittaa kuitenkin vain arkeologin työn Lismajänkällä. Siihen, milloin pyyntikuopat kaivettiin, rekisteri ei anna vastausta, sillä kuoppien ikää ei ole siinä määritetty.",
+    "sources": {
+      "https://www.kyppi.fi/palveluikkuna/mjreki/read/asp/r_kohde_det.aspx?KOHDE_ID=1000000895": "Kulttuuriympäristön palveluikkuna",
+      "https://kittila.fi/sites/default/files/2021-09/Kaavaselostus%2C%20sivut%2071-79.pdf#page=4": "Microsoft Word - Levi OYK Selostus 25.02.2008.doc"
+    },
+    "published": "2026-12-29T13:10:55.807311+02:00",
+    "deadline": "2027-02-25T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
   }
 }

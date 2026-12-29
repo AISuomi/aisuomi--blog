@@ -1,5 +1,12 @@
 [
   {
+    "id": "43989",
+    "title": "Lismajänkän pyyntikuoppien ikä on avoin",
+    "intro": "Rautusjärven pohjoisrannalla, Kittilän Lismajänkällä, sijaitsee pyyntikuoppia. Järven rannalla olevan kylän nimi esiintyy kunnan kaavaselostuksessa kahdessa muodossa: Rauduskylä ja…",
+    "url": "/tarinat/43989.html",
+    "deadline": "2027-02-25T18:30:00+02:00"
+  },
+  {
     "id": "43529",
     "title": "Kolme noidanlukkoa Piesjoen katajakedoilla",
     "intro": "Piesjoen eteläpuolella laaja rantahietikko vaihettuu kuivaksi niityksi eli kedoksi. Utsjoen kunnan luontoselvityksessä rantahietikolla havaittiin tenonajuruohoa ja rantavehnää. Pie…",
@@ -12,12 +19,5 @@
     "intro": "Pohjois-Kittilässä Syvä Tepastojoen varrella sijaitseva Lompolon kylä on saanut nimensä Lompolojärvestä. Kylän kansanperinteessä sen lähistöllä asui yksisilmäisiä jättiläisiä, joit…",
     "url": "/tarinat/43915.html",
     "deadline": "2027-02-21T18:30:00+02:00"
-  },
-  {
-    "id": "43641",
-    "title": "Piesjoen hietikolta katajakedolle",
-    "intro": "Karigasniemen seudulla Utsjoella Piesjoen laaja rantahietikko vaihtuu vähitellen kuivaksi niityksi eli kedoksi. Hietikolla kasvaa rantavehnää ja tenonajuruohoa. Nimestään huolimatt…",
-    "url": "/tarinat/43641.html",
-    "deadline": "2027-02-28T18:30:00+02:00"
   }
 ]
