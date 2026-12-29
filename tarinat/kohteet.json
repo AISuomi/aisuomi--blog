@@ -1150,5 +1150,21 @@
     "status": "active",
     "fact_checked": true,
     "editorial_version": 5
+  },
+  "43529": {
+    "id": "43529",
+    "title": "Kolme noidanlukkoa Piesjoen katajakedoilla",
+    "auction_title": "Karigasniemi Piesjoki Biesjohskáidi * pelto & metsärinne määräala yhteisosuuksin * n.250m Teno lle",
+    "url": "https://huutomylly.fi/huutokaupat/karigasniemi-piesjoki-biesjohskaidi-pelto-metsarinne-maaraala-yhteisosuuksin-n250m-teno-lle-43529",
+    "body": "Piesjoen eteläpuolella laaja rantahietikko vaihettuu kuivaksi niityksi eli kedoksi. Utsjoen kunnan luontoselvityksessä rantahietikolla havaittiin tenonajuruohoa ja rantavehnää. Piesjoen katajakedoilta löytyi puolestaan kolme noidanlukkolajia: pohjannoidanlukko, ketonoidanlukko ja suikeanoidanlukko. Saman joen varrelta selvitykseen kirjattiin näin sekä rantahietikon että katajaketojen kasveja. Piesjoen pohjoissaamenkielinen nimi on Biesjohka. Piesjoen, Tenon ja Roavveája-ojan välinen kaira tunnetaan nimellä Biesjohskáidi, ja se sijaitsee Tenonlaaksossa Karigasniemen pohjoispuolella.",
+    "sources": {
+      "https://www.utsjoki.fi/wp-content/uploads/2019/07/kaavaselostuskarigasehdotus26092006jakelu.pdf#page=62": "Microsoft Word - Kaavaselostus_Karigas_ehdotus26092006_jakelu.doc",
+      "https://julkaisut.metsa.fi/wp-content/uploads/sites/2/2021/10/a161.pdf#page=159": "Bážasvárri (3911 2) Vaara Kaivojoenjänkän koillispuolella. Pohjoissaamea; *bážas* = haavoittunut (ampumalla), *várri* = vaara. 5 B12: 120"
+    },
+    "published": "2026-12-29T05:02:31.718629+02:00",
+    "deadline": "2027-02-28T18:30:00+02:00",
+    "status": "active",
+    "fact_checked": true,
+    "editorial_version": 5
   }
 }
