@@ -405,7 +405,7 @@
     },
     "published": "2026-12-11T00:58:35.044520+02:00",
     "deadline": "2026-12-30T18:30:00+02:00",
-    "status": "unknown",
+    "status": "ended",
     "fact_checked": true,
     "editorial_version": 5
   },
@@ -437,7 +437,7 @@
     },
     "published": "2026-12-12T07:56:24.459681+02:00",
     "deadline": "2026-12-31T18:30:00+02:00",
-    "status": "active",
+    "status": "unknown",
     "fact_checked": true,
     "editorial_version": 5
   },
@@ -453,7 +453,7 @@
     },
     "published": "2026-12-12T07:56:59.944628+02:00",
     "deadline": "2026-12-31T18:45:00+02:00",
-    "status": "active",
+    "status": "unknown",
     "fact_checked": true,
     "editorial_version": 5
   },
